@@ -1,4 +1,4 @@
-A Page is a collection of Buttons that represent the keys of a Stream Deck device.
+A Page is a collection of [Button](https://github.com/devleaks/streamdecks/wiki/Button)s that represent the keys of a Stream Deck device.
 A Page is a YAML-formatted file wthat mainly contains a list of Button configurations.
 
 A Streamdeck can have more than one page and it is possible to assign a button to change to another Page of different buttons.
