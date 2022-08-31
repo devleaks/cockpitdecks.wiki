@@ -15,10 +15,29 @@ Button types are defined by:
 1. What they display (simple icon, multiple icons, data value...)
 
 Currently, the following button types are:
+1. Page
 1. Single (i.e. single key press)
 1. Toggle
 1. LongPress
 1. Display
+
+## Page
+
+The page type button is used to load another page of buttons on the Stream Deck device.
+
+For page type button, the name attribute is mandatory and  must match the name of the page
+that will be loaded.
+
+Example of page type button:
+```
+  - index: 4
+    type: page
+    name: next_page
+    icon: folder
+    label: Next Page
+```
+
+When button 4 will be pressed, page named `next_page` will be loaded.
 
 ## Single
 
