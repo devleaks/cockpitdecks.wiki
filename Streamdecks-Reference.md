@@ -1,6 +1,6 @@
 Streamdecks uses a single `config.yaml` file to configure all Stream Deck devices usable by X-Plane.
 
-## Configuration File
+# Configuration File
 
 The file named `config.yaml` in the folder esdconfig is used to assign layouts to decks.
 
@@ -25,7 +25,7 @@ A deck configuration contains the following parameters:
   (`l`eft, `c`enter, `r`ight, `t`op, `m`iddle, `b`ottom, example: `cm` (center, middle))
 
 
-## Directory structure
+# Directory structure
 
 The esdconfig folder content is organized as follow:
 
