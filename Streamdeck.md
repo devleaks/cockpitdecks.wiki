@@ -4,4 +4,4 @@ A Streamdeck can be named to address it. It also contain Stream Deck specific pa
 
 A Streamdeck contains a `device` attribute that points at a HID representation of the Elgato Stream Deck device.
 
-A Streamdeck is driven by a [https://github.com/devleaks/streamdecks/wiki/Layout](Layout), a collection of one or more Pages that represent a set of keys displayed to the user.
+A Streamdeck is driven by a [Layout](https://github.com/devleaks/streamdecks/wiki/Layout), a collection of one or more Pages that represent a set of keys displayed to the user.
