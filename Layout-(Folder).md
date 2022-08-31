@@ -1,4 +1,4 @@
-A Layout is a container (folder) that contains Pages.
+A Layout is a container (folder) that contains [Page](https://github.com/devleaks/streamdecks/wiki/Layout-(Folder))s.
 
 For a given aircraft, it is possible to use different models of Stream Deck. Pages will be different on each stream deck, because the number of keys of different Stream Deck device models differs.
 
