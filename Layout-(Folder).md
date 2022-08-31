@@ -1,6 +1,6 @@
 A Layout is a container (folder) that contains Pages.
 
-For a given aircraft, it is possible to use different models of Stream Deck. Pages will be different, because the number of keys of different Stream Deck device models differs.
+For a given aircraft, it is possible to use different models of Stream Deck. Pages will be different on each stream deck, because the number of keys of different Stream Deck device models differs.
 
 For example, for an aircraft, one can have a set of Pages for a Stream Deck with 15 buttons. Someone else, may have a set of Pages but buttons will be organized differently because that deck has 32 keys.
 
