@@ -23,3 +23,13 @@ To interface with X-Plane, we have the following hooks:
 1. Read datarefs values
 
 Buttons have to cope with those basic elements to create interactive buttons on the Stream Deck device displays.
+
+## Icons
+
+Buttons can be assigned one or more icons.
+
+Each icon should be a square PNG image. 128x128 is sufficient for all decks (as of 2022.)
+Streamdecks will resize the image to the appropriate size for the deck. (Size is different for deck models.)
+
+In addition to the icon, if present, a label will be laid over the image.
+It is possible to control the label text, font, size, color and position (lateral left, center, right, vertical top, middle, bottom or image).
