@@ -4,9 +4,9 @@
 
 ```
 PI_streamdecks
-  + Streamdecks
-      + Streamdeck
-          + Page
-              + Buttons
+  + Streamdecks (1)
+      + Streamdeck (1+)
+          + Page (1+)
+              + Buttons (1+)
                   + XPlaneAPI
 ```
