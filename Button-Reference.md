@@ -6,6 +6,7 @@ Optionnaly, a button may have the following optional attributes:
 1. A name
 1. A label (and label attributes such as label-font, label-size, label-position)
 1. A icon
+1. Options (a comma separated list of keywords, or keyword=value)
 
 Other attributes (mandatory and optional) vary with the Button type.
 
