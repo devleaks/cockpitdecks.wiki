@@ -1,0 +1,34 @@
+The rendering of a button has two phases:
+
+1. Selection of an icon
+1. Labeling
+
+The selection of the icon may be a complex process that involves a lot of the button's attributes.
+Label can also be quite complex, depending on the needs of the display.
+
+# Icon Selection
+
+## Single Icon Button
+
+For single icon button, the selection is straightforward since the only icon available will be used.
+
+## Multi-Icon Button
+
+When a button has two or more icon, there is a process that ultimately returns the icon's index to use.
+If there are three icons, there is a procedure that returns 0, 1, or 2.
+
+The procedure that returns 0, 1, or 2 is called `get_image` and places the icon to use in the Button's `key_icon` attribute.
+
+The behavior of the `get_image` procedure varies with the type of button.
+
+# Labelling
+
+## Label
+
+In its simplest form, labeling simply overlay the text of the label attribute,
+taking into account label size, color, and position.
+
+## Display Value
+
+Alternatively, the label is provided by a procedure called `get_label` and place the label in the Button's `key_label` attribute.
+The behavior of the `get_label ` procedure varies with the type of button.
