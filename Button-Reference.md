@@ -110,8 +110,15 @@ Options are used internally by buttons.
 
 The page type button is used to load another page of buttons on the Stream Deck device.
 
+#### Name
+
 For page type button, the name attribute is mandatory and  must match the name of the page
 that will be loaded.
+
+```
+name: AUTO_PILOT_SWITCH
+```
+
 
 Example of page type button:
 ```
@@ -122,7 +129,7 @@ Example of page type button:
     label: Next Page
 ```
 
-When button 4 will be pressed, page named `next_page` will be loaded.
+When button at index 4 will be pressed, page named `next_page` will be loaded.
 
 # Reload Button
 
