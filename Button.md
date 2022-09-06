@@ -33,3 +33,26 @@ Streamdecks will resize the image to the appropriate size for the deck. (Size is
 
 In addition to the icon, if present, a label will be laid over the image.
 It is possible to control the label text, font, size, color and position (lateral left, center, right, vertical top, middle, bottom or image).
+
+
+### Button Naming for Airbuses
+
+Here is an attempt at logically naming textual Airbus display switches.
+
+If the button has a single display line (fire, etc.) its name is
+
+`TEXT_COLOR[_ON|_OFF]`
+
+If the button has two lines of text:
+
+`TEXT_COLOR_TEXT_COLOR`
+
+The first `TEXT_COLOR` is for the line "above", the second one for the line "below".
+
+Valid Airbus colors are: `RED`, `GREEN`, `BLUE`, `WHITE`, `AMBER`, `LIGHT_AMBER`, `DARK_ORANGE`
+
+##### Cycles
+
+When there is a succession of displayed states, they are named
+
+`BUTTON_NAME_{integer counter}`
