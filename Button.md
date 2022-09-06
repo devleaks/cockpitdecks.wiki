@@ -45,7 +45,7 @@ If the button has a single display line (fire, etc.) its name is
 
 If the button has two lines of text:
 
-`TEXT_COLOR_TEXT_COLOR`
+`FAULT_AMBER_OFF_LIGHT_AMBER`
 
 ![FAULT_AMBER_OFF_LIGHT_AMBER](https://github.com/devleaks/streamdecks/blob/main/docs/images/FAULT_ALIGN.png?raw=true)
 
@@ -55,7 +55,7 @@ Valid Airbus colors are: `RED`, `GREEN`, `BLUE`, `WHITE`, `AMBER`, `LIGHT_AMBER`
 
 If the text is framed in a highlight box, it is prefixed with FR_ like so:
 
-`TEXT_COLOR_FR_TEXT_COLOR`
+`NONE_FR_ON_BLUE`
 
 ![NONE_FR_ON_BLUE](https://github.com/devleaks/streamdecks/blob/main/docs/images/NONE_ON_BLUE.png?raw=true)
 
