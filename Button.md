@@ -65,4 +65,4 @@ When there is a succession of displayed states, they are named
 
 `F.GREENS_{integer counter}`
 
-![NONE_FR_ON_BLUE](https://github.com/devleaks/streamdecks/blob/main/docs/images/F.GREENS_SEQ.png?raw=true)
+![NONE_FR_ON_BLUE](https://github.com/devleaks/streamdecks/blob/main/docs/images/F.GREEN_SEQ.png?raw=true)
