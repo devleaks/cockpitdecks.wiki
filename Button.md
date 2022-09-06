@@ -63,4 +63,6 @@ If the text is framed in a highlight box, it is prefixed with FR_ like so:
 
 When there is a succession of displayed states, they are named
 
-`BUTTON_NAME_{integer counter}`
+`F.GREENS_{integer counter}`
+
+![NONE_FR_ON_BLUE](https://github.com/devleaks/streamdecks/blob/main/docs/images/F.GREENS_SEQ.png?raw=true)
