@@ -63,6 +63,6 @@ If the text is framed in a highlight box, it is prefixed with FR_ like so:
 
 When there is a succession of displayed states, they are named
 
-`F.GREENS_{integer counter}`
+`F.GREENS{integer counter}`
 
 ![NONE_FR_ON_BLUE](https://github.com/devleaks/streamdecks/blob/main/docs/images/F.GREEN_SEQ.png?raw=true)
