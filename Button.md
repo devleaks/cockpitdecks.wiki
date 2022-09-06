@@ -51,6 +51,12 @@ The first `TEXT_COLOR` is for the line "above", the second one for the line "bel
 
 Valid Airbus colors are: `RED`, `GREEN`, `BLUE`, `WHITE`, `AMBER`, `LIGHT_AMBER`, `DARK_ORANGE`
 
+If the text is framed in a highlight box, it is prefixed with FR_ like so:
+
+`TEXT_COLOR_FR_TEXT_COLOR`
+
+
+
 ##### Cycles
 
 When there is a succession of displayed states, they are named
