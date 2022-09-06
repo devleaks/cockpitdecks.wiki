@@ -103,8 +103,63 @@ or a name=value pair like so:
 ```
 options: quantity=5,stops=4
 ```
-
 Options are used internally by buttons.
+
+#### Icons
+
+Buttons have two attributes where we can point at icon files.
+
+##### Icon
+
+It its simplest form, a button has one icon that is displayed on the Stream Deck key image.
+The button never changes. A label can be laid over.
+
+##### Multi-icons
+
+A button can also have an ordered list of icons attached to it.
+In this case, the button has a process to determine which icon in the list will be used for display.
+
+##### Icon Selection Process
+
+When a data ref value changes, the button get notified of the change and receives the new value.
+Buttons often keep a local copy of dataref values of interest to it.
+
+Techincally speaking, the button must compute the index (an integer value between 0 and `number-of-icons` - 1),
+of the icon it will use.
+
+A button will use the following algorithm to determine the icon to use (its index).
+
+###### Counter
+
+If a button has set the option `counter`, the value that will be used is the number of times the button has been pressed
+since Streamdecks started.
+
+###### Single Dataref
+
+If there is a single dataref referenced, it will use the value of the dataref to determine which icon to load.
+
+###### Multiple datarefs
+
+If there are more than one dataref necessary to compute the state of a button, we will use a "formula"
+to combine all datarefs and supply the necessary index value.
+
+Actually, single-dataref buttons can also use the formula.
+
+The formula is a text string attribute `dataref-rpn`.
+The formula is a [reverse polish notation](https://en.wikipedia.org/wiki/Reverse_Polish_notation) formula
+using very simple math functions: +, -, ×, /, ceil, floor.
+In the formula, we can use ${dataref-name} to refer to the value of a dataref.
+
+Adds dataref A value to dataref B value:
+```
+dataref-rpn: ${A} ${B} +
+```
+
+Adds floor(3 * dataref A value) to floor(4* dataref B value):
+```
+dataref-rpn: ${A} 3 * floor ${B} 4 * floor +
+```
+
 
 # Page Button
 
@@ -138,5 +193,18 @@ When pressed, it the whole aicraft Streamdecks configurations and attempts to sh
 were shown before the reload on each deck.
 It is mainly used by designer to speed up testing of buttons and pages.
 
+# None Button
+
+The None Button is for display only. It has no action attached to it.
+
 # Push Button
 
+#### Command
+
+The `command` is the X-Plane command that is executed when the button is PRESSED.
+
+####
+
+# Dual Button
+
+A Dual Button is similar to a Push button, however, it has 2 commands: The first one is activated when the button is PRESSED, the second one is activated when the button is RELEASED.
