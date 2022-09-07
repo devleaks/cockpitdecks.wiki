@@ -55,14 +55,14 @@ Valid Airbus colors are: `RED`, `GREEN`, `BLUE`, `WHITE`, `AMBER`, `LIGHT_AMBER`
 
 If the text is framed in a highlight box, it is prefixed with FR_ like so:
 
-`NONE_FR_ON_BLUE`
+`NONE_ON_BLUE_FR`
 
-![NONE_FR_ON_BLUE](https://github.com/devleaks/streamdecks/blob/main/docs/images/NONE_ON_BLUE.png?raw=true)
+![NONE_ON_BLUE_FR](https://github.com/devleaks/streamdecks/blob/main/docs/images/NONE_ON_BLUE.png?raw=true)
 
 ##### Cycles
 
 When there is a succession of displayed states, they are named
 
-`F.GREENS{integer counter}`
+`F.GREENS_{integer counter}`
 
-![NONE_FR_ON_BLUE](https://github.com/devleaks/streamdecks/blob/main/docs/images/F.GREEN_SEQ.png?raw=true)
+![F.GREEN_SEQ](https://github.com/devleaks/streamdecks/blob/main/docs/images/F.GREEN_SEQ.png?raw=true)
