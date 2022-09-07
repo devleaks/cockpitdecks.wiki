@@ -35,7 +35,7 @@ In addition to the icon, if present, a label will be laid over the image.
 It is possible to control the label text, font, size, color and position (lateral left, center, right, vertical top, middle, bottom or image).
 
 
-### Button Naming for Airbuses
+### Button Naming for Airbus Aicrafts
 
 Here is an attempt at logically naming textual Airbus display switches.
 
@@ -43,17 +43,24 @@ If the button has a single display line (fire, etc.) its name is
 
 `TEXT_COLOR[_ON|_OFF]`
 
-If the button has two lines of text:
+If the button has two lines of text, the name is made of the text, followed by `_`, followed by the color of the text.
+This is repeated for each of the two lines, with an additional `_` in between.
+
+`TEXT1_COLOR1_TEXT2_COLOR2`
+
+If the second text (bottom text) if surrounded by a frame, we add `_FR` to the name of the icon.
+
+Valid Airbus colors are: `RED`, `DARK_ORANGE`, `GREEN`, `BLUE`, `WHITE`, `AMBER`, `LIGHT_AMBER`
+(note: `LIGHT_AMBER` is really `WHITE` with some reflections added to it...)
+
+##### Examples
 
 `FAULT_AMBER_OFF_LIGHT_AMBER`
 
 ![FAULT_AMBER_OFF_LIGHT_AMBER](https://github.com/devleaks/streamdecks/blob/main/docs/images/FAULT_ALIGN.png?raw=true)
 
-The first `TEXT_COLOR` is for the line "above", the second one for the line "below".
 
-Valid Airbus colors are: `RED`, `GREEN`, `BLUE`, `WHITE`, `AMBER`, `LIGHT_AMBER`, `DARK_ORANGE`
-
-If the text is framed in a highlight box, it is prefixed with FR_ like so:
+If the (bottom) text is framed in a highlight box, it is suffixed with _FR like so:
 
 `NONE_ON_BLUE_FR`
 
