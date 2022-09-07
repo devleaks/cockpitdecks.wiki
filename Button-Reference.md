@@ -62,6 +62,17 @@ icon: BUTTON_ON
 
 Icon should be in PNG format. It is not necessary to specify the file name extension.
 
+
+#### Uniform Color Icon
+
+If the icon attribute is not present and the icon-color attribute is present,
+a uniform color icon will be generated. Color should be presented as a tuple of (red, green, blue)
+intensities between 0 and 255.
+
+```
+icon-color: (200, 0, 0)
+```
+
 #### Label
 
 Label of the button.
@@ -74,12 +85,42 @@ Optionnaly, the label may have the following additional attributes:
 label: Auto Pilot
 ```
 
+A Label can contain a reference to a dataref.
+Currently, the label can only be the dataref value.
+The label need to be formatted like this:
+
+```
+label: ${sim/aircraft/position/latitude}
+label-format: "{3.6f}"
+```
+The `label-format` is a python format string. The dataref value will be supplied to it like
+
+```
+"{3.6f}".format( dataref_value )
+```
+
 #### Label Size
 
 Size of the label, an integer value for the pixel size of the font.
 
 ```
 label-size: 14
+```
+
+#### Label Font
+
+Font name to be used for label.
+
+```
+label-font: LCD.ttf
+```
+
+#### Label Color
+
+Color of the font for label.
+
+```
+label-color: red
 ```
 
 #### Label Position
