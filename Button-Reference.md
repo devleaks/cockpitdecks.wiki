@@ -50,29 +50,6 @@ Button name should be unique for a given page.
 name: AUTO_PILOT_SWITCH
 ```
 
-#### Icon
-
-Unique icon used to represent the button.
-
-If no icon is supplied, the default icon is used.
-
-```
-icon: BUTTON_ON
-```
-
-Icon should be in PNG format. It is not necessary to specify the file name extension.
-
-
-#### Uniform Color Icon
-
-If the icon attribute is not present and the icon-color attribute is present,
-a uniform color icon will be generated. Color should be presented as a tuple of (red, green, blue)
-intensities between 0 and 255.
-
-```
-icon-color: (200, 0, 0)
-```
-
 #### Label
 
 Label of the button.
@@ -150,22 +127,44 @@ Options are used internally by buttons.
 
 Buttons have two attributes where we can point at icon files.
 
+Icon should be in PNG format. It is not necessary to specify the file name extension.
+
 ##### Icon
 
 It its simplest form, a button has one icon that is displayed on the Stream Deck key image.
 The button never changes. A label can be laid over.
+
+```
+icon: BUTTON_IMAGE
+```
 
 ##### Multi-icons
 
 A button can also have an ordered list of icons attached to it.
 In this case, the button has a process to determine which icon in the list will be used for display.
 
+```
+multi-icons:
+  - BUTTON_ON
+  - BUTTON_OFF
+```
+
+#### Uniform Color Icon
+
+If the icon attribute is not present and the icon-color attribute is present,
+a uniform color icon will be generated. Color should be presented as a tuple of (red, green, blue)
+intensities between 0 and 255.
+
+```
+icon-color: (200, 0, 0)
+```
+
 ##### Icon Selection Process
 
 When a data ref value changes, the button get notified of the change and receives the new value.
-Buttons often keep a local copy of dataref values of interest to it.
+Buttons keep a local copy of dataref values of interest to it.
 
-Techincally speaking, the button must compute the index (an integer value between 0 and `number-of-icons` - 1),
+Technically speaking, the button must compute the index (an integer value between 0 and `number-of-icons` - 1),
 of the icon it will use.
 
 A button will use the following algorithm to determine the icon to use (its index).
@@ -175,9 +174,20 @@ A button will use the following algorithm to determine the icon to use (its inde
 If a button has set the option `counter`, the value that will be used is the number of times the button has been pressed
 since Streamdecks started.
 
+###### Bounce
+
+If a button has set the option `bounce`, the value that will be used will cycle up and down: 0-1-2-1-0-1-2...
+
 ###### Single Dataref
 
 If there is a single dataref referenced, it will use the value of the dataref to determine which icon to load.
+If the dataref does not return an index value, you must supply a little formula that will compute the
+index value from the dataref value.
+
+For exemple, if a dataref returns 0 when it is OFF, and 0.3 when it is ON, you will need aa little formula like:
+```
+floor( 3 * dataref_value + 0.5 )
+```
 
 ###### Multiple datarefs
 
