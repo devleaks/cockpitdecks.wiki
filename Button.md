@@ -55,9 +55,9 @@ Valid Airbus colors are: `RED`, `DARK_ORANGE`, `GREEN`, `BLUE`, `WHITE`, `AMBER`
 
 ##### Examples
 
-`FAULT_AMBER_OFF_LIGHT_AMBER`
+`FAULT_AMBER_ALIGN_LIGHT_AMBER`
 
-![FAULT_AMBER_OFF_LIGHT_AMBER](https://github.com/devleaks/streamdecks/blob/main/docs/images/FAULT_ALIGN.png?raw=true)
+![FAULT_AMBER_ALIGN_LIGHT_AMBER](https://github.com/devleaks/streamdecks/blob/main/docs/images/FAULT_ALIGN.png?raw=true)
 
 
 If the (bottom) text is framed in a highlight box, it is suffixed with _FR like so:
