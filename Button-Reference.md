@@ -39,7 +39,7 @@ Currently, the following button types are:
 
 They will be detailed below.
 
-Optionnally, buttons may contain the following attributes.
+Optionnally, buttons may contain the following attributes:
 
 ### Name
 
@@ -50,25 +50,24 @@ Button name should be unique for a given page.
 name: AUTO_PILOT_SWITCH
 ```
 
+If no name is supplied, a button receives the name `btn-{index value}`.
+
 ### Label
 
 Label of the button.
 
 If present, the label will be laid over the icon.
-
-Optionnaly, the label may have the following additional attributes:
-
 ```
 label: Auto Pilot
 ```
 
 A Label can contain one or more references to a dataref.
 The label need to be formatted like this:
-
 ```
 label: Current value: ${sim/aircraft/position/latitude}
 label-format: "{3.6f}"
 ```
+
 The `label-format` is a python format string. The dataref value will be supplied to it like
 ```
 "{3.6f}".format( dataref_value )
@@ -83,6 +82,9 @@ label-format:
   - "{3.6f}"
 ```
 (2 formats for 2 datarefs.)
+If no format is supplied, the value of the dataref is printed with default format.
+
+Optionnaly, the label may have the following additional attributes:
 
 #### Label Size
 
@@ -111,8 +113,8 @@ label-color: red
 #### Label Position
 
 A two-letter code to justify the label on the key.
-The first letter indicates Left, Center, or Right.
-The second letter indicates Top, Middle, or Bottom.
+The first letter indicates horizontal justification: Left, Center, or Right.
+The second letter indicates vertical justification: Top, Middle, or Bottom.
 
 ```
 label-position: rb
@@ -125,10 +127,12 @@ An option can either be a switch type value (present or not) like so:
 ```
 options: highlight,show_map
 ```
+
 or a name=value pair like so:
 ```
 options: quantity=5,stops=4
 ```
+
 Options are used internally by buttons.
 
 ### Icons
@@ -149,7 +153,7 @@ icon: BUTTON_IMAGE
 #### Multi-icons
 
 A button can also have an ordered list of icons attached to it.
-In this case, the button has a process to determine which icon in the list will be used for display.
+In this case, the button has an algorithm to determine which icon in the list will be used for display.
 
 ```
 multi-icons:
@@ -170,7 +174,7 @@ icon-color: (200, 0, 0)
 #### Icon Selection Process
 
 When a data ref value changes, the button get notified of the change and receives the new value.
-Buttons keep a local copy of dataref values of interest to it.
+Buttons keep a local copy of dataref values of interest to it (for label, or icon selection).
 
 Technically speaking, the button must compute the index (an integer value between 0 and `number-of-icons` - 1),
 of the icon it will use.
@@ -180,7 +184,7 @@ A button will use the following algorithm to determine the icon to use (its inde
 ##### Counter
 
 If a button has set the option `counter`, the value that will be used is the number of times the button has been pressed
-since Streamdecks started.
+since Streamdecks started. Depending on this value, the icons will cycles between all icons supplied in multi-icons.
 
 ##### Bounce
 
@@ -189,6 +193,7 @@ If a button has set the option `bounce`, the value that will be used will cycle 
 ##### Single Dataref
 
 If there is a single dataref referenced, it will use the value of the dataref to determine which icon to load.
+
 If the dataref does not return an index value, you must supply a little formula that will compute the
 index value from the dataref value.
 
@@ -196,15 +201,15 @@ For exemple, if a dataref returns 0 when it is OFF, and 0.3 when it is ON, you w
 ```
 floor( 3 * dataref_value + 0.5 )
 ```
+(More about formulae below.)
 
 ##### Multiple datarefs
 
-If there are more than one dataref necessary to compute the state of a button, we will use a "formula"
-to combine all datarefs and supply the necessary index value.
-
-Actually, single-dataref buttons can also use the formula.
+If there are more than one dataref necessary to compute the state of a button, we will use a formula
+to combine all datarefs and supply the necessary index value. (A single-dataref buttons can also use the formula.)
 
 The formula is a text string attribute `dataref-rpn`.
+
 The formula is a [reverse polish notation](https://en.wikipedia.org/wiki/Reverse_Polish_notation) formula
 using very simple math functions: +, -, ×, /, ceil, floor.
 In the formula, we can use ${dataref-name} to refer to the value of a dataref.
@@ -214,10 +219,11 @@ Adds dataref A value to dataref B value:
 dataref-rpn: ${A} ${B} +
 ```
 
-Adds floor(3 * dataref A value) to floor(4* dataref B value):
+Adds floor(3 * dataref A value) to floor(4 * dataref B value):
 ```
 dataref-rpn: ${A} 3 * floor ${B} 4 * floor +
 ```
+RPN avoids complications caused by grouping parenthesis.
 
 # Page Button
 
@@ -225,44 +231,57 @@ The page type button is used to load another page of buttons on the Stream Deck 
 
 #### Name
 
-For page type button, the name attribute is mandatory and  must match the name of the page
+The name attribute of a page button is mandatory and  must match the name of the page
 that will be loaded.
-
-```
-name: AUTO_PILOT_SWITCH
-```
-
 
 Example of page type button:
 ```
-  - index: 4
-    type: page
-    name: next_page
-    icon: folder
-    label: Next Page
+index: 4
+type: page
+name: AUTO_PILOT_SWITCH
 ```
 
-When button at index 4 will be pressed, page named `next_page` will be loaded.
+When button at index 4 will be pressed, page named `AUTO_PILOT_SWITCH` will be loaded.
 
 # Reload Button
 
 The Reload button is a utility button.
+
 When pressed, it the whole aicraft Streamdecks configurations and attempts to show the pages that
 were shown before the reload on each deck.
-It is mainly used by designer to speed up testing of buttons and pages.
+It is mainly used by designer to speed up development and testing of buttons and pages.
 
 # None Button
 
 The None Button is for display only. It has no action attached to it.
+It can be pressed a thousand times, it won't do anything.
 
 # Push Button
+
+A `push` is the most common type of button and performs an action each time it is pressed.
+
+A `push` button has the following mandatory parameters:
 
 #### Command
 
 The `command` is the X-Plane command that is executed when the button is PRESSED.
 
-####
 
 # Dual Button
 
 A Dual Button is similar to a Push button, however, it has 2 commands: The first one is activated when the button is PRESSED, the second one is activated when the button is RELEASED.
+
+A `dual` button has the following mandatory parameters:
+
+#### Command
+
+If a single command is supplied, the command `command/begin` will be executed when pressed,
+and `command/end` will be executed when released.
+
+If two commands are supplied, the first one will be used when pressed,
+and the second one where released.
+
+# Updown Button
+
+An `updown` button is used when command "cycles" back and forth between two limits.
+For example, a updown command varies like so: 0-1-2-3-2-1-0-1-2-3-2-1...
