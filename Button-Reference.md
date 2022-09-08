@@ -62,19 +62,27 @@ Optionnaly, the label may have the following additional attributes:
 label: Auto Pilot
 ```
 
-A Label can contain a reference to a dataref.
-Currently, the label can only be the dataref value.
+A Label can contain one or more references to a dataref.
 The label need to be formatted like this:
 
 ```
-label: ${sim/aircraft/position/latitude}
+label: Current value: ${sim/aircraft/position/latitude}
 label-format: "{3.6f}"
 ```
 The `label-format` is a python format string. The dataref value will be supplied to it like
-
 ```
 "{3.6f}".format( dataref_value )
 ```
+
+If more than one dataref is present in the label, each dataref can be formatted individually
+but in this case, there must be a matching number of datarefs in the label and number of formats supplied
+```
+label: lat: ${sim/aircraft/position/latitude}, lon: ${sim/aircraft/position/longitude}
+label-format:
+  - "{3.6f}"
+  - "{3.6f}"
+```
+(2 formats for 2 datarefs.)
 
 #### Label Size
 
