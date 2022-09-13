@@ -9,15 +9,11 @@ When using streamdecks as a XPPython3 plugin, to work around this limitation,
 we decompose streamdecks key monitoring in two monitoring loops.
 
 The first loop, provided by StreamDeck module using regular set key callback from a python `threading.Thread`,
-copies key state to streamdecks, no X-Plane SDK call.
+enqueues key state to streamdecks, no X-Plane SDK call.
 
 The second one, provided by streamdecks when used as a plugin,
-is a flight loop that monitors copied key states (by the first loop)
-and does the processing, including calling X-Plane SDK functions.
-
-(Yet, another alternative when using streamdecks as a XPPython3 plugin would be to call X-Plane SDK functions
-through commands only using UDP, but this is limited to commands only.)
-
+is a flight loop that dequeues key states (enqueued by the first loop)
+and does the X-Plane processing, including calling X-Plane SDK functions.
 
 ## Notes
 
