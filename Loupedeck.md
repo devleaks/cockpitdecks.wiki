@@ -13,6 +13,8 @@ and specific Button types.
 
 ## LoupedeckLive Attributes
 
+## Loupedeck Page Attributes
+
 X-side-icon
 X-side-color
 X-side-text (top, center, bottom)
@@ -25,8 +27,31 @@ center-background-image
 
 ### Button
 
+A LoupedeckLive Button materialize the buttons at the bottom of the deck, numbered "circle" and then 1 to 7
+for a total of 8 buttons. For each button, the color can be set.
+Button can be pressed and released.
+
 ### Knob
+
+A Knob Button materialise LoupedeckLive lateral knobs.
+Knobs can be both pushed and rotated.
 
 ### Swipe
 
+(Currently not implemented.)
+
 #### Continous Swipe
+
+(Currently not implemented.)
+
+### Vibrate
+
+Vibrate is a display-only "button".
+It is not rendered on screen.
+It is "rendered" through vibrations.
+
+The main component of a Vibrate Button is the dataref.
+When the dataref value changes, the button vibrates.
+
+The pattern of vibration can either be fixed (the same for all activation),
+or selected based on dataref, or datarefs values.
