@@ -1,4 +1,4 @@
-Streamdecks uses a single `config.yaml` file to configure all Stream Deck devices usable by X-Plane.
+Decks uses a single `config.yaml` file to configure all devices usable by X-Plane.
 
 # Configuration File
 
