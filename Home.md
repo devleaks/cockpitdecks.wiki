@@ -1,4 +1,4 @@
-## Welcome to Cockpit Deck
+### Welcome to Cockpit Deck
 
 Cockpit Deck is a XPPython3 plugin to interface
 
