@@ -1,0 +1,1 @@
+Visual representation materialize the status of a button or small display (lights, led, small screens...)
