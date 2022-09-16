@@ -36,6 +36,11 @@ Button can be pressed and released.
 A Knob Button materialise LoupedeckLive lateral knobs.
 Knobs can be both pushed and rotated.
 
+### Side
+
+Side buttons materialize left and right side large buttons. They are regular push buttons, however,
+they accept up to 3 labels in front of each knob.
+
 ### Swipe
 
 (Currently not implemented.)
