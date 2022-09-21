@@ -12,4 +12,4 @@ In addition to global parameters, Cockpit contain all individual
 - [XTouchMini](https://github.com/devleaks/streamdecks/wiki/XTouchMini)s
 
 Each of these devices perform actions when their buttons, knobs, or sliders are activated.
-The action they perform is supplied in [Layout](https://github.com/devleaks/streamdecks/wiki/Layout) files.
+The action they perform is supplied in [Layout Folder](https://github.com/devleaks/streamdecks/wiki/Layout-(Folder))s.
