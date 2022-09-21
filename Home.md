@@ -9,3 +9,5 @@ Cockpit Deck is a XPPython3 plugin to interface
 with X-Plane flight simulator.
 
 The project just started and is in active development.
+
+To browse this documentation, [Cockpit](https://github.com/devleaks/cockpitdecks/wiki/Cockpit) is the "top-most" entity.
