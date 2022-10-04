@@ -171,6 +171,12 @@ intensities between 0 and 255.
 icon-color: (200, 0, 0)
 ```
 
+#### Airbus Icon
+
+Airbus cockpit button follow a standard presentation (across all aircrafts).
+There is a special icon type to draw those buttons on the fly (!) with proper illumination, color, and settings.
+Please refer to [this page](https://github.com/devleaks/cockpitdecks/wiki/Button-Airbus) for details.
+
 #### Icon Selection Process
 
 When a data ref value changes, the button get notified of the change and receives the new value.
