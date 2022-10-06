@@ -25,15 +25,15 @@ The internal counter can cycle in two manners:
 1. Linear: 0-1-2-3-0-1-2-3-0-1 ...
 1. Bounce: 0-1-2-3-2-1-0-1-2-3-2 ...
 
-# Long Press Button
+## Long Press Button
 
 A Long Press Button initiate a BeginCommand when the button is pressed, and a EndCommad when it is released.
 
 # Knob
 
-## Dual Option
+### Dual Option
 
-# Push / Pull Knob
+## Push / Pull Knob
 
-# Turn or Press-Turn-Release Knob
+## Turn or Press-Turn-Release Knob
 
