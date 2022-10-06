@@ -27,7 +27,13 @@ The internal counter can cycle in two manners:
 
 ## Long Press Button
 
+A Long Press Button executes a single command while it is pressed and maintained pressed.
 A Long Press Button initiate a BeginCommand when the button is pressed, and a EndCommad when it is released.
+
+Please refer to the X-Plane SDK for explanations on those commands.
+
+Please also note that the execution of Long Press Command through UDP requires a small XPPython plugin
+(provided with cockpitdecks) to be installed.
 
 # Knob
 
