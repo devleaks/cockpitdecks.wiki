@@ -27,4 +27,13 @@ The internal counter can cycle in two manners:
 
 # Long Press Button
 
-A Long Press Button initiate a BeginCommand when the button is pressed, and a EndCommad when it is released. 
+A Long Press Button initiate a BeginCommand when the button is pressed, and a EndCommad when it is released.
+
+# Knob
+
+## Dual Option
+
+# Push / Pull Knob
+
+# Turn or Press-Turn-Release Knob
+
