@@ -2,6 +2,12 @@ Buttons can perform a variety of actions depending on their options.
 
 Most of the time, the action is the name of a X-Plane command.
 
+We islated the following different types of buttons:
+
+1. Push buttons.
+1. Knobs that can be turned (clockwise, counter-clockwise) and sometimes pushed as well.
+1. Sliders or cursor that can be moved up and down.
+
 # Push Button
 
 ## Single Command Push Button
@@ -42,4 +48,10 @@ Please also note that the execution of Long Press Command through UDP requires a
 ## Push / Pull Knob
 
 ## Turn or Press-Turn-Release Knob
+
+# Slider
+
+## Virtual Sliders
+
+## Sliders
 
