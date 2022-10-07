@@ -14,8 +14,10 @@ In addition to global parameters, Cockpit contain all individual
 Each of these devices perform actions when their buttons, knobs, or sliders are activated.
 The action they perform is defined in [Layout Folder](https://github.com/devleaks/streamdecks/wiki/Layout-(Folder))s.
 
-The Cockpit also contains an [XPlane](https://github.com/devleaks/streamdecks/wiki/XPlane) entity responsible
-for performing actions in XPlane. There are currently 2 versions of XPlane:
+The Cockpit Deck manager delegates execution of commands
+to a [XPlane](https://github.com/devleaks/streamdecks/wiki/XPlane) entity responsible
+for executing actions in XPlane.
+There are currently 2 versions of XPlane:
 
-1. XPlaneUDP performs actions through the UDP port of XPlane. In this case, Cockpit can run on a remote computer.
-1. XPlaneSDK performs actions thought X-Plane SDK and must, therefore be installed as a XPPython3 plugin.
+1. XPlaneUDP performs actions through the UDP port of XPlane. In this case, Cockpitdecks can run on a remote computer.
+1. XPlaneSDK performs actions thought X-Plane SDK and must, therefore Cockpitdecks must be installed as a XPPython3 plugin.
