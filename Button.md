@@ -16,6 +16,10 @@ For example, the simplest type `push` defines
 
 # Action Component (X-Plane Commands)
 
+The [Action](https://github.com/devleaks/cockpitdecks/wiki/Button-Actions) definition part
+of the button configuration defines what Cockpitdeck will ask X-Plane
+to do when a button is pressed, touched, or turned.
+
 A deck device sends an event
 1. when a button is pressed (state is true),
 1. when a button is released (state is false),
@@ -28,11 +32,12 @@ To interface with X-Plane, we have the following hooks:
 1. Read datarefs values to change the appearance of a button,
 1. Write datarefs values to reflect actions by the user.
 
-Buttons uses those basic elements to create interactive buttons representation on deck device displays.
+Buttons uses those basic elements to create interactive buttons representation on deck device displays
+in a [varied](https://github.com/devleaks/cockpitdecks/wiki/Button-Actions) way.
 
 # Representation Component (Icons)
 
-Buttons can be assigned one or more icons.
+Buttons can be assigned one or more [icons](https://github.com/devleaks/cockpitdecks/wiki/Button-Icons).
 
 Each icon should be a square PNG image. 128x128 is sufficient for all decks (as of 2022).
 (Note: Internally, cockpitdecks normalizes icon sizes to 256x256 pixels for sharper images.)
