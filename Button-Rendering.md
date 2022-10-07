@@ -14,7 +14,7 @@ For single icon button, the selection is straightforward since the only icon ava
 
 ## Multi-Icon Button
 
-When a button has two or more icon, there is a process that ultimately returns the icon's index to use.
+When a button has two or more icons, there is a process that ultimately returns the icon's index to use.
 If there are three icons, there is a procedure that returns 0, 1, or 2.
 
 The procedure that returns 0, 1, or 2 is called `get_image` and places the icon to use in the Button's `key_icon` attribute.
