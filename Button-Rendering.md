@@ -19,9 +19,12 @@ If there are three icons, there is a procedure that returns 0, 1, or 2.
 
 The procedure that returns 0, 1, or 2 is called `get_image` and places the icon to use in the Button's `key_icon` attribute.
 
-The behavior of the `get_image` procedure varies with the type of button.
+The behavior of the `get_image` procedure varies with the type of the button.
 
 # Labelling
+
+Labelling is a complex process used to lay text over the icon image.
+Text can either be simple static text, or a more complex dynamic text that varies with the values of one or more underlying datarefs.
 
 ## Label
 
