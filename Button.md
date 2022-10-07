@@ -37,13 +37,14 @@ in a [varied](https://github.com/devleaks/cockpitdecks/wiki/Button-Actions) way.
 
 # Representation Component (Icons)
 
-Buttons can be assigned one or more [icons](https://github.com/devleaks/cockpitdecks/wiki/Button-Icons).
+Buttons can be assigned one or more [representation](https://github.com/devleaks/cockpitdecks/wiki/Button-Rendering).
 
-Each icon should be a square PNG image. 128x128 is sufficient for all decks (as of 2022).
-(Note: Internally, cockpitdecks normalizes icon sizes to 256x256 pixels for sharper images.)
+The simplest representation is a static icon image.
+Each icon is a square PNG image. 128x128 is sufficient for all decks (as of 2022).
+(Internally, cockpitdecks normalizes icon sizes to 256x256 pixels for sharper images.)
 Decks will resize the image to the appropriate size for the device. (Size is different for different deck models.)
 
-In addition to the icon, if present, a label will be laid over the image.
+In addition to the icon, a label may be laid over the image.
 It is possible to control the label text, font, size, color and position (lateral left, center, right, vertical top, middle, bottom or image).
 
 The text of a label can be staticly defined in the layout or variable through some dataref values and formating.
