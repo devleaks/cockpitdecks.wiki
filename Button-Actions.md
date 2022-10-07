@@ -10,16 +10,47 @@ We islated the following different types of buttons:
 
 # Push Button
 
+## No Action Button
+
+A button is the association of a action and a representation.
+However, sometimes, it is advisable to use a button for representation only.
+Pressing the button has no action at all.
+
+This is the simplest, basic form of a Button. No action, just a representation.
+
+```
+button:
+    index: 4
+    type: none
+    label: Hello, world!
+```
+
 ## Single Command Push Button
 
 A single command Push button execute the command each time it is pressed.
 Nothing is performed when it is released.
+
+Please note that this wiki page only enumerates button types
+as how they can be used to perform actions.
+
+Another page enumerates how and what buttons can display,
+how they can be rendered on the deck device.
+The two functions are not necessarily related or connected.
 
 ## Dual (Command) Button
 
 A Dual Command button executes alternatively 2 commands when it is pressed.
 It can be used for example to simulate push / pull commands.
 Nothing is performed when it is released.
+
+## Long Press Button
+
+A Long Press Button executes a single command while it is pressed and continue executing the same command while it is maintained pressed.
+A Long Press Button initiate a BeginCommand when the button is pressed, and a EndCommad when it is released.
+Please refer to the X-Plane SDK for explanations on those command behaviors.
+
+Please note that the execution of Long Press Command through UDP requires a small XPPython plugin
+(provided with cockpitdecks) to be installed to "relay" the execution of long press commands.
 
 ## UpDown Button
 
@@ -28,30 +59,49 @@ and another command when its internal counter decreases.
 
 The internal counter can cycle in two manners:
 
-1. Linear: 0-1-2-3-0-1-2-3-0-1 ...
-1. Bounce: 0-1-2-3-2-1-0-1-2-3-2 ...
-
-## Long Press Button
-
-A Long Press Button executes a single command while it is pressed and maintained pressed.
-A Long Press Button initiate a BeginCommand when the button is pressed, and a EndCommad when it is released.
-
-Please refer to the X-Plane SDK for explanations on those commands.
-
-Please also note that the execution of Long Press Command through UDP requires a small XPPython plugin
-(provided with cockpitdecks) to be installed.
+1. Linear: 0-1-2-3-0-1-2-3-0-1 ... (in which case the same, unique command is executed over and ver again)
+1. Bounce: 0-1-2-3-2-1-0-1-2-3-2 ... (in which case, a first command is executed when index increases, and
+   another command is executed when the index decreases.
 
 # Knob
 
-### Dual Option
+Knob buttons have one or more behavior than can possibly be combined:
+1. They can be turned, left or right.
+1. They sometimes can be pushed like Push Buttons.
+
+The Push action can be used to generate more command handling behaviors.
+
+## Knob Button
+
+In its simplest form, a Knob button has 2 behavior handled separately.
+1. Rotations left or right trigger the execution of 2 different commands,
+1. Pression on the button trigger the executuin of 1 or 2 other commands, very much like simple Push Buttons.
+
+However, it is possible to combine the two behaviors to create more types of command handling.
 
 ## Push / Pull Knob
 
+Each push on the Knob simulates alternative push and pull actions on the Knob.
+Then, depending on the interal state of the Knob (pushed or pulled), different commands can be executed.
+In this case, 4 different commands can be executed by turing the Knob,
+and optionally two additional commands when the button is pushed or pulled.
+
 ## Turn or Press-Turn-Release Knob
+
+Each Knob can either be rotated without further action (2 possible commands),
+or can be rotated when it is pushed (2 supplemntary commands).
+In this case, 4 different commands can be executed by turing the Knob and pushing it while turning it.
 
 # Slider
 
 ## Virtual Sliders
 
+A virtual slider is a slider whose value is deduced from contacts with the device.
+For example, the Loupedeck Device generates touch and swipe events when touched on its surface.
+It is possible to transform those swipe events into linear cursor mouvements (in width and/or height movements)
+and be interpreted as such.
+
 ## Sliders
 
+A Slider is a button that has a value between a minimal and a maximal value depending on its position.
+Moving the slider in one directing increases its value, while moving it in the opposite direction decreases it.
