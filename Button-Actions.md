@@ -71,6 +71,12 @@ Knob buttons have one or more behavior than can possibly be combined:
 
 The Push action can be used to generate more command handling behaviors.
 
+Knobs can be used in two different ways:
+1. They can be used through commands: A command is executed each time the button is turned by a small amount.
+1. THey can be used directly to "drive" a value that increases or decreases when turned,
+   and the value can be used directly to either trigger somme commands
+   or to be wrtten directly in a X-Plane Dataref.
+
 ## Knob Button
 
 In its simplest form, a Knob button has 2 behavior handled separately.
