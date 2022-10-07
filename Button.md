@@ -2,9 +2,10 @@ A Button is a representation of a key or knob on the deck device.
 
 A button mainly contains 2 components:
 1. An action component that defines what the button will do when pressed and/or turned.
-1. A representation component that defines what the button displays (image, text...).
+1. Optionally, if it is rendered as an image on the device, a button will have
+   a representation component that defines what the button displays (image, overlay label and text, etc.).
 
-Buttons have a type that defines both above component.
+Buttons have a type that defines the association of both above components.
 
 For example, the simplest type `push` defines
 
@@ -13,7 +14,7 @@ For example, the simplest type `push` defines
 1. And optionally, a another representation to reflect that the button was pressed or
    to reflect a state change in the X-Plane simulator.
 
-## Actions (X-Plane Commands)
+# Action Component (X-Plane Commands)
 
 A deck device sends an event
 1. when a button is pressed (state is true),
@@ -24,21 +25,21 @@ A deck device sends an event
 To interface with X-Plane, we have the following hooks:
 1. Execute a command "once",
 1. Execute a command when a button is pressed and maintained pressed,
-1. Read datarefs values
-1. Write datarefs values
+1. Read datarefs values to change the appearance of a button,
+1. Write datarefs values to reflect actions by the user.
 
 Buttons uses those basic elements to create interactive buttons representation on deck device displays.
 
-## Icons
+# Representation Component (Icons)
 
 Buttons can be assigned one or more icons.
 
 Each icon should be a square PNG image. 128x128 is sufficient for all decks (as of 2022).
-Decks will resize the image to the appropriate size for the device. (Size is different for differnet deck models.)
-
 (Note: Internally, cockpitdecks normalizes icon sizes to 256x256 pixels for sharper images.)
+Decks will resize the image to the appropriate size for the device. (Size is different for different deck models.)
 
 In addition to the icon, if present, a label will be laid over the image.
 It is possible to control the label text, font, size, color and position (lateral left, center, right, vertical top, middle, bottom or image).
 
+The text of a label can be staticly defined in the layout or variable through some dataref values and formating.
 
