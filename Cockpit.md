@@ -12,7 +12,7 @@ In addition to global parameters, Cockpit contain all individual
 - [XTouchMini](https://github.com/devleaks/streamdecks/wiki/XTouchMini)s
 
 Each of these devices perform actions when their buttons, knobs, or sliders are activated.
-The action they perform is supplied in [Layout Folder](https://github.com/devleaks/streamdecks/wiki/Layout-(Folder))s.
+The action they perform is defined in [Layout Folder](https://github.com/devleaks/streamdecks/wiki/Layout-(Folder))s.
 
 The Cockpit also contains an [XPlane](https://github.com/devleaks/streamdecks/wiki/XPlane) entity responsible
 for performing actions in XPlane. There are currently 2 versions of XPlane:
