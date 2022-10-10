@@ -49,3 +49,6 @@ it is simply called `display` and there is no `dual` attribute.
 Colors are limited to a small subset of possibilities.
 The color of the text label on buttons matters in the Airbus cockpit and is standardized.
 
+# Summary
+
+![Airbus Button Structure](https://github.com/devleaks/cockpitdecks/blob/main/docs/images/airbus-buttons.png)
