@@ -7,7 +7,7 @@ This only affect the rendering of the button, not its function.
 
 To create an Airbus Button for a deck key, the following condition must meet:
 
-1. There cannot be any `icon` or `icons` attributes.
+1. There cannot be any `icon` or `multi-icons` attributes.
 1. There must be a structured airbus attribute.
 
 ```
