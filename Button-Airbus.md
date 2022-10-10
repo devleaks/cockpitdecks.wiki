@@ -1,6 +1,8 @@
 Airbus cockpit exhibit buttons that are uniform across all modern aircraft types.
 There is a limited number of button types.
+
 So Cockpitdecks made a special button icon type for Airbus-like buttons.
+
 This only affect the rendering of the button, not its function.
 
 To create an Airbus Button for a deck key, the following condition must meet:
@@ -23,3 +25,27 @@ To create an Airbus Button for a deck key, the following condition must meet:
         color: white
       options: no_blurr
 ```
+
+The structured `airbus` attrbiute describes what the button display.
+
+Buttons that are reproduced by this type of rendering are:
+
+1. Larger square (push) buttons with either one or two distinct display parts.
+1. Medium rectangular buttons with 3 green LEDs and some text.
+1. Smaller rectangular buttons with 3 light yellow LEDs and some text.
+
+Often, the function of the button is displayed above the button.
+This is called the "title" of the button.
+
+If the single physical button is used to display 2 independent informations,
+they are threated as 2 independent haves of the same button.
+The two halves are named `display` and `dual` and behave independently.
+Each has its own set of label (or LED if the label is not supplied), font, size, color,
+and optional frame around the label.
+
+If the single physical button is used to display a single information,
+it is simply called `display` and there is no `dual` attribute.
+
+Colors are limited to a small subset of possibilities.
+The color of the text label on buttons matters in the Airbus cockpit and is standardized.
+
