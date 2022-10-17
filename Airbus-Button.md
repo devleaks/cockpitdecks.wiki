@@ -18,8 +18,6 @@ To create an Airbus Button for a deck key, the following condition must meet:
   - index: 10
     type: push
     airbus:
-      title:
-        text: PURPOSE
       display:
         text: "AVAIL"
         color: lime
@@ -30,7 +28,7 @@ To create an Airbus Button for a deck key, the following condition must meet:
       options: no_blurr
 ```
 
-The structured `airbus` attrbiute describes what the button display.
+The structured `airbus` attribute describes what the button display.
 
 Buttons that are reproduced by this type of rendering are:
 
@@ -39,7 +37,7 @@ Buttons that are reproduced by this type of rendering are:
 1. Smaller rectangular buttons with 3 light yellow LEDs and some text.
 
 Often, the function of the button is displayed above the button.
-This is called the "title" of the button.
+This is the label of the button.
 
 If the single physical button is used to display 2 independent informations,
 they are threated as 2 independent haves of the same button.
@@ -51,7 +49,10 @@ If the single physical button is used to display a single information,
 it is simply called `display` and there is no `dual` attribute.
 
 Colors are limited to a small subset of possibilities.
-The color of the text label on buttons matters in the Airbus cockpit and is standardized.
+The color of the text label on buttons has a special meaning in the Airbus cockpit and should remain standardized.
+
+Most of the time, each part of the button, `display` and `dual` if present,
+is driven by a single dataref that tells whether the button is lit (ON) or not (OFF).
 
 # Summary
 
