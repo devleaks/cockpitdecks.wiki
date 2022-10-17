@@ -24,4 +24,4 @@ There are currently 2 versions of XPlane:
 
 ## Overall Architecture
 
-![Architecture](https://github.com/devleaks/cockpitdecks/docs/images/cockpitdecks.drawio.png)
+![Architecture](https://github.com/devleaks/cockpitdecks/blob/main/docs/images/cockpitdecks.drawio.png?raw=true)
