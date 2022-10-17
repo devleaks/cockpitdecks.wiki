@@ -1,6 +1,10 @@
 Airbus cockpit exhibit buttons that are uniform across all modern Airbus aircraft types.
 There is a limited number of button types.
 
+![Airbus buttons](https://github.com/devleaks/cockpitdecks/blob/main/docs/images/ex1.png?raw=true)
+
+![Airbus buttons](https://github.com/devleaks/cockpitdecks/blob/main/docs/images/ex2.png?raw=true)
+
 So Cockpitdecks made a special button icon type for Airbus-like buttons.
 
 This only affect the rendering of the button, not its function.
