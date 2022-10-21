@@ -25,7 +25,6 @@ To create an Airbus Button for a deck key, the following condition must meet:
         text: "OFF"
         framed: True
         color: white
-      options: no_blurr
 ```
 
 The structured `airbus` attribute describes what the button display.
