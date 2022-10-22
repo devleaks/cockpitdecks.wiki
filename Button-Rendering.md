@@ -33,5 +33,19 @@ taking into account label size, color, and position.
 
 ## Display Value
 
-Alternatively, the label is provided by a procedure called `get_label` and place the label in the Button's `key_label` attribute.
-The behavior of the `get_label ` procedure varies with the type of button.
+Alternatively, the label is provided by a procedure called `get_label`.
+The behavior of the `get_label` procedure varies with the type of button.
+
+The label may contain direct references to dataref values:
+```
+label: ${sim/cockpit2/radios/actuators/com1_frequency_hz_833}
+```
+displays the COM1 frequency as a label.
+
+The label may also contain the `${dataref-rpn}` keyword to display the value of the `dataref-rpn` attribute (after its evaluation):
+```
+label: ${dataref-rpn} mBar
+label-format: "{: 4.0f}"
+dataref-rpn: ${sim/cockpit/misc/barometer_setting} 33.8639 *
+```
+displays the barometric pressure as a label, rounded to millibars.
