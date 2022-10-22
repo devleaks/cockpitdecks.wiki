@@ -20,7 +20,7 @@ for executing actions in XPlane.
 There are currently 2 versions of XPlane:
 
 1. XPlaneUDP performs actions through the UDP port of XPlane. In this case, Cockpitdecks can run on a remote computer.
-1. XPlaneSDK performs actions thought X-Plane SDK and must, therefore Cockpitdecks must be installed as a XPPython3 plugin.
+1. XPlaneSDK performs actions thought X-Plane SDK. Therefore, in this case, Cockpitdecks must be installed as a XPPython3 plugin.
 
 ## Overall Architecture
 
