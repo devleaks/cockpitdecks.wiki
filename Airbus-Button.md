@@ -56,3 +56,19 @@ is driven by a single dataref that tells whether the button is lit (ON) or not (
 # Summary
 
 ![Airbus Button Structure](https://github.com/devleaks/cockpitdecks/blob/main/docs/images/airbus-buttons.png)
+
+# Aibus, or Airbus Button
+
+This is a no operation button, only used for display of information.
+It is equivalent to Button, or button type `none`, but with Airbus-type rendering.
+
+# Airbus Push Button
+
+This is equivalent to button type `push`, but with Airbus-type rendering.
+
+# Airbus Animate
+
+This is equivalent to button type `animate`, but with Airbus-type rendering.
+Please note that currently the button is "animated" as a whole.
+There is no instance of button that only has `display` or `dual` part animated.
+(Although it could easily be programmed.)
