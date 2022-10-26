@@ -6,6 +6,11 @@ The rendering of a button has two phases:
 The selection of the icon may be a complex process that involves a lot of the button's attributes.
 Label can also be quite complex, depending on the needs of the display.
 
+# The `render` Function
+
+When the appearnce of a button has changed, its `render` function will be called
+to provoke the rendering of the button on the deck's display.
+
 # Icon Selection
 
 ## Single Icon Button
