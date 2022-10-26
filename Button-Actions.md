@@ -8,6 +8,11 @@ We islated the following different types of buttons:
 1. Knobs that can be turned (clockwise, counter-clockwise) and sometimes pushed as well.
 1. Sliders or cursor that can be moved up and down.
 
+# The `activate` Function
+
+When a button is pushed, turned, or otherwise activated, the procedure `activate` is called
+with parameters that model the interaction with the button.
+
 # Push Button
 
 ## No Action Button
