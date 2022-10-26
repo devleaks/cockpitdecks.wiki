@@ -1,10 +1,13 @@
 A Page is a collection of [Button](https://github.com/devleaks/streamdecks/wiki/Button)s that represent the keys of a deck device.
-A Page is a YAML-formatted file wthat mainly contains a list of Button configurations.
 
-A deck can have more than one page and it is possible to assign a button to change to another Page of different buttons.
+A Page is a YAML-formatted file wthat contains a list of Button configurations.
 
-Buttons on a page have an index, a value that designate a key on the device.
+A deck can have more than one page.
+It is possible to assign a button to present another Page with different buttons.
 
-A Page has a name and is designated by that name that should be unique in the Layout.
-A Page can also contain optional "page-level" attributes such as the overall color of icons
-or whether to fill unassigned icons with a placeholder or not.
+Buttons on a page have an index, a value that designate a very precise key on the device.
+
+A Page has a name and is designated by that name. A Page's name should be unique for a given Layout.
+
+A Page also contains optional "page-level" attributes such as the overall color of icons or labels,
+or whether to fill unassigned icons with a placeholder image or not.
