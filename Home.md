@@ -10,4 +10,4 @@ with X-Plane flight simulator.
 
 The project just started and is in active development.
 
-To browse this documentation, [Cockpit](https://github.com/devleaks/cockpitdecks/wiki/Cockpit) is the "top-most" entity.
+To browse this documentation, the [Cockpit](https://github.com/devleaks/cockpitdecks/wiki/Cockpit) is the highest level entity.
