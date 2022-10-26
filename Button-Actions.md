@@ -2,7 +2,7 @@ Buttons can perform a variety of actions depending on their options.
 
 Most of the time, the action is the name of a X-Plane command.
 
-We islated the following different types of buttons:
+We identified the following different types of buttons:
 
 1. Push buttons.
 1. Knobs that can be turned (clockwise, counter-clockwise) and sometimes pushed as well.
