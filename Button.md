@@ -1,4 +1,4 @@
-A Button is a representation of a key or knob on the deck device.
+A Button is a representation of a key, knob, or slider on the deck device.
 
 A button mainly contains 2 components:
 1. An action component that defines what the button will do when pressed and/or turned.
