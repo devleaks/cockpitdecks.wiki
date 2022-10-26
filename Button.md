@@ -29,8 +29,8 @@ A deck device sends an event
 To interface with X-Plane, we have the following hooks:
 1. Execute a command "once",
 1. Execute a command when a button is pressed and maintained pressed,
-1. Read datarefs values to change the appearance of a button,
-1. Write datarefs values to reflect actions by the user.
+1. Write datarefs values to reflect actions by the user,
+1. Read datarefs values to change the appearance of a button.
 
 Buttons uses those basic elements to create interactive buttons representation on deck device displays
 in a [varied](https://github.com/devleaks/cockpitdecks/wiki/Button-Actions) way.
@@ -42,7 +42,7 @@ Buttons can be assigned one or more [representation](https://github.com/devleaks
 The simplest representation is a static icon image.
 Each icon is a square PNG image. 128x128 is sufficient for all decks (as of 2022).
 (Internally, cockpitdecks normalizes icon sizes to 256x256 pixels for sharper images.)
-Decks will resize the image to the appropriate size for the device. (Size is different for different deck models.)
+Decks will resize the image to the appropriate size for the device. (Size is different for different deck model.)
 
 In addition to the icon, a label may be laid over the image.
 It is possible to control the label text, font, size, color and position (lateral left, center, right, vertical top, middle, bottom or image).
