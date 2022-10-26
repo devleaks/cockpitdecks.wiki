@@ -4,9 +4,9 @@ When the pilot selects an aircraft in X-Plane,
 Cockpit will locate all deck configurations in the aicraft folder
 and render Pages and Buttons on each deck.
 
-Cockpit also contains global configuration and options and orchestrate all decks.
+Cockpit orchestrate all decks and also contains global configuration and options.
 
-In addition to global parameters, Cockpit contain all individual
+Finally, Cockpit contain all individual configurations for
 - [Streamdeck](https://github.com/devleaks/streamdecks/wiki/Streamdeck)s
 - [Loupedeck](https://github.com/devleaks/streamdecks/wiki/Loupedeck)s
 - [XTouchMini](https://github.com/devleaks/streamdecks/wiki/XTouchMini)s
@@ -14,7 +14,7 @@ In addition to global parameters, Cockpit contain all individual
 Each of these devices perform actions when their buttons, knobs, or sliders are activated.
 The action they perform is defined in [Layout Folder](https://github.com/devleaks/streamdecks/wiki/Layout-(Folder))s.
 
-The Cockpit delegates execution of commands
+Cockpit delegates execution of commands
 to a [XPlane](https://github.com/devleaks/streamdecks/wiki/XPlane) entity responsible
 for executing actions in XPlane simulator.
 There are currently 2 versions of the XPlane entity:
