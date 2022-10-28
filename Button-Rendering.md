@@ -8,8 +8,11 @@ Label can also be quite complex, depending on the needs of the display.
 
 # The `render` Function
 
-When the appearnce of a button has changed, its `render` function will be called
+When the appearance of a button changes, its `render` function is called
 to provoke the rendering of the button on the deck's display.
+
+THe deck then fetches necessary information from the button (icon image with label, etc.)
+and send the collected information to the device for display.
 
 # Icon Selection
 
