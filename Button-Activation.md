@@ -24,13 +24,13 @@ Here is an example of such a slider/touch/cursor event (in this case, a 2-D swip
 ```
 {
     'begin_key': 'left',
-    'begin_x': 31,
-    'begin_y': 31,
+    'begin_x': 26,
+    'begin_y': 58,
     'end_key': 'left',
-    'end_x': 35,
-    'end_y': 35,
-    'diff_x': 4,
-    'diff_y': 102,
+    'end_x': 29,
+    'end_y': 191,
+    'diff_x': 3,
+    'diff_y': 133,
     'same_key': True
 }
 ```
