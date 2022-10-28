@@ -1,7 +1,7 @@
 A Button is a representation of a key, knob, or slider on the deck device.
 
 A button mainly contains 2 components:
-1. An action component that defines what the button will do when pressed and/or turned.
+1. An activation component that defines what the button will do when pressed and/or turned.
 1. Optionally, if it is rendered as an image on the device, a button will have
    a representation component that defines what the button displays (image, overlay label and text, etc.).
 
@@ -14,7 +14,7 @@ For example, the simplest type `push` defines
 1. And optionally, a another representation to reflect that the button was pressed or
    to reflect a state change in the X-Plane simulator.
 
-# Action Component (X-Plane Commands)
+# Activation Component (X-Plane Commands)
 
 The [Action](https://github.com/devleaks/cockpitdecks/wiki/Button-Actions) definition part
 of the button configuration defines what Cockpitdeck will ask X-Plane
@@ -35,7 +35,7 @@ To interface with X-Plane, we have the following hooks:
 Buttons uses those basic elements to create interactive buttons representation on deck device displays
 in a [varied](https://github.com/devleaks/cockpitdecks/wiki/Button-Actions) way.
 
-# Representation Component (Icons)
+# Representation Component (Rendering, Icons)
 
 Buttons can be assigned one or more [representation](https://github.com/devleaks/cockpitdecks/wiki/Button-Rendering).
 
