@@ -20,6 +20,21 @@ The interaction with the button is modeled as follow:
 1. When a knob is turned clockwise, the activation is 3,
 1. When a slider or cursor is moved, the activation is not an integer value but a whole dict with initial and final values.
 
+Here is an example of such a slider/touch/cursor event (in this case, a 2-D swipe event on a Loupedeck device:
+```
+{
+    'begin_key': 'left',
+    'begin_x': 31,
+    'begin_y': 31,
+    'end_key': 'left',
+    'end_x': 35,
+    'end_y': 35,
+    'diff_x': 4,
+    'diff_y': 102,
+    'same_key': True
+}
+```
+
 # Push Button
 
 ## No Action Button
