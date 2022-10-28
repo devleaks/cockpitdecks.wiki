@@ -13,6 +13,14 @@ We identified the following different types of buttons:
 When a button is pushed, turned, or otherwise activated, the procedure `activate` is called
 with parameters that model the interaction with the button.
 
+The interaction with the button is modeled as follow:
+1. When a button is pushed, the activation is 1,
+1. When a button is released, the activation is 0,
+1. When a knob is turned counter-clockwise, the activation is 2,
+1. When a knob is turned clockwise, the activation is 3,
+1. When a slider or cursor is moved, the activation is 4 and an additional pair of parameters is set in the button
+   to find the initial and the ending value of the slider or cursor.
+
 # Push Button
 
 ## No Action Button
