@@ -3,7 +3,7 @@ A Button is a representation of a key, knob, or slider on the deck device.
 A button mainly contains 2 components:
 1. An activation component that defines what the button will do when pressed and/or turned.
 1. Optionally, if it is rendered as an image on the device, a button will have
-   a representation component that defines what the button displays (image, overlay label and text, etc.).
+   a representation component that defines what the button displays (image, overlay label and text, or sometimes simply a color, etc.).
 
 Buttons have a type that defines the association of both above components.
 
