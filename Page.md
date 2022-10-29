@@ -3,7 +3,7 @@ A Page is a collection of [Button](https://github.com/devleaks/streamdecks/wiki/
 A Page is a YAML-formatted file wthat contains a list of Button configurations.
 
 A deck can have more than one page.
-It is possible to assign a button to present another Page with different buttons.
+It is possible to assign a button to switch to another Page with different buttons.
 
 Buttons on a page have an index, a value that designate a very precise key on the device.
 
