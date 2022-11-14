@@ -1,4 +1,14 @@
-The rendering of a button has two phases:
+Buttons can be assigned one or more representation.
+
+The simplest representation is a static icon image.
+Each icon is a square PNG image. 128x128 is sufficient for all decks (as of 2022).
+(Internally, cockpitdecks normalizes icon sizes to 256x256 pixels for sharper images.)
+Decks will resize the image to the appropriate size for the device. (Size is different for different deck model.)
+
+In addition to the icon, a label may be laid over the image.
+It is possible to control the label text, font, size, color and position (lateral left, center, right, vertical top, middle, bottom or image).
+
+The text of a label can be staticly defined in the layout or variable through some dataref values and formating.The rendering of a button has two phases:
 
 1. Selection of an icon
 1. Labeling
