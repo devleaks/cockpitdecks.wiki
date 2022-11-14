@@ -1,6 +1,6 @@
 ### Welcome to Cockpit Deck
 
-Cockpit Deck is a XPPython3 plugin to interface
+Cockpit Deck (or Cockpitdeck) is a software package written in python to interface
 
 - Elgato Stream Decks
 - Loupedeck LoupedeckLive
@@ -8,6 +8,6 @@ Cockpit Deck is a XPPython3 plugin to interface
 
 with X-Plane flight simulator.
 
-The project just started and is in active development.
+The project is in active development.
 
-To browse this documentation, the [Cockpit](https://github.com/devleaks/cockpitdecks/wiki/Cockpit) is the highest level entity.
+To browse this documentation, let's start with the [Cockpit](https://github.com/devleaks/cockpitdecks/wiki/Cockpit).
