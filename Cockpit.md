@@ -23,8 +23,14 @@ There are currently 2 versions of the XPlane entity:
 
 ## Overall Architecture
 
+The following picture explains the two versions of the XPlane entity that relays
+deck actions to X-Plane commands.
+
 ![Setup](https://github.com/devleaks/cockpitdecks/blob/main/docs/images/setup.png?raw=true)
 
 ## Cockpitdeck Internal Architecture
+
+The following pictures the different entities used by Cockpitdeck, their organization,
+and all relations between them.
 
 ![Architecture](https://github.com/devleaks/cockpitdecks/blob/main/docs/images/cockpitdecks.drawio.png?raw=true)
