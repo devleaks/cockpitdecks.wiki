@@ -1,5 +1,11 @@
 A Streamdeck represents a physical Elgato Stream Deck device for use with X-Plane.
 
+There are currently 3 models of Stream Deck that differ
+by the number of configurable buttons:
+1. XL: 32 buttons (4x8)
+1. 15 buttons (3x5)
+1. Small: 6 buttons (2x3)
+
 A Streamdeck can be named to address it. It also contain Stream Deck specific parameters.
 
 It is designated by its serial number.
