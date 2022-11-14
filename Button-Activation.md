@@ -8,6 +8,22 @@ We identified the following different types of buttons:
 1. Knobs that can be turned (clockwise, counter-clockwise) and sometimes pushed as well.
 1. Sliders or cursor that can be moved up and down.
 
+A deck device sends an event
+1. when a button is pressed (state is true),
+1. when a button is released (state is false),
+1. when a knob is turned clockwise,
+1. when a knob is turned counter clockwise.
+
+To interface with X-Plane, we have the following hooks:
+1. Execute a command "once",
+1. Execute a command when a button is pressed and maintained pressed,
+1. Write datarefs values to reflect actions by the user,
+1. Read datarefs values to change the appearance of a button.
+
+The `command` attribute of the button configuration defines what Cockpitdeck will ask X-Plane
+to do when a button is pressed, touched, or turned.
+
+
 # The `activate` Function
 
 When a button is pushed, turned, or otherwise activated, the procedure `activate` is called
