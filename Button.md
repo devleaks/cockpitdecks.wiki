@@ -1,9 +1,11 @@
 A Button is a representation of a key, knob, or slider on the deck device.
 
 A button contains 2 components:
-1. An activation component that defines what the button will do when pressed and/or turned.
-1. Optionally, if it is rendered on the device, a button will have a representation component that defines
-   what the button displays (image, overlay label and text, or sometimes simply a color, etc.).
+1. An [activation](https://github.com/devleaks/cockpitdecks/wiki/Button-Activation)
+   component that defines what the button will do when pressed and/or turned.
+1. Optionally, if it is rendered on the device, a button will have a
+   [representation](https://github.com/devleaks/cockpitdecks/wiki/Button-Rendering)
+   component that defines what the button displays (image, overlay label and text, or sometimes simply a color, etc.).
 
 The `type` of a Button defines the association of both above components.
 
@@ -25,27 +27,6 @@ buttons:
     command: sim/map/show_current
     label: X-Plane Map
 ```
-
-# Activation Component (X-Plane Commands)
-
-The [Action](https://github.com/devleaks/cockpitdecks/wiki/Button-Actions) definition part
-of the button configuration defines what Cockpitdeck will ask X-Plane
-to do when a button is pressed, touched, or turned.
-
-A deck device sends an event
-1. when a button is pressed (state is true),
-1. when a button is released (state is false),
-1. when a knob is turned clockwise,
-1. when a knob is turned counter clockwise.
-
-To interface with X-Plane, we have the following hooks:
-1. Execute a command "once",
-1. Execute a command when a button is pressed and maintained pressed,
-1. Write datarefs values to reflect actions by the user,
-1. Read datarefs values to change the appearance of a button.
-
-Buttons uses those basic elements to create interactive buttons representation on deck device displays
-in a [varied](https://github.com/devleaks/cockpitdecks/wiki/Button-Actions) way.
 
 # Representation Component (Rendering, Icons)
 
