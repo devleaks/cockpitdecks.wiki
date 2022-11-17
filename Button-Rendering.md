@@ -8,7 +8,9 @@ Decks will resize the image to the appropriate size for the device. (Size is dif
 In addition to the icon, a label may be laid over the image.
 It is possible to control the label text, font, size, color and position (lateral left, center, right, vertical top, middle, bottom or image).
 
-The text of a label can be staticly defined in the layout or variable through some dataref values and formating.The rendering of a button has two phases:
+The text of a label can be staticly defined in the configuration of the button or variable through some dataref values and formating.
+
+The rendering of a button has two phases:
 
 1. Selection of an icon
 1. Labeling
