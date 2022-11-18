@@ -13,7 +13,7 @@ Cockpit contain all individual configurations for
 Each of these devices perform actions when their buttons, knobs, or sliders are activated.
 The action they perform is defined in [Layout Folder](https://github.com/devleaks/streamdecks/wiki/Layout-(Folder))s.
 
-## Interaction with X-Plane: Command Execution
+## Interaction with X-Plane: How Commmands are Executed
 
 Cockpit delegates execution of commands
 to a [XPlane](https://github.com/devleaks/streamdecks/wiki/XPlane) entity responsible
