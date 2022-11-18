@@ -1,6 +1,4 @@
-Cockpit delegates execution of commands
-to a [XPlane](https://github.com/devleaks/streamdecks/wiki/XPlane) entity responsible
-for executing actions in XPlane simulator.
+The XPlane entity is responsible for executing actions in XPlane simulator.
 There are currently 2 versions of the XPlane entity:
 
 1. XPlaneUDP performs actions through the UDP port of XPlane. In this case, Cockpitdecks can run on a remote computer.
@@ -11,8 +9,8 @@ deck actions to X-Plane commands.
 
 ![Setup](https://github.com/devleaks/cockpitdecks/blob/main/docs/images/setup.png?raw=true)
 
-In the first case, the UDP version requires a little XPPython3 plugin to enable long press command,
-not accessible through UDP.
+In the first case, the UDP version requires a XPPython3 plugin (provided with this software)
+to enable long press command, not accessible through UDP.
 
 
 # X-Plane UDP Interface
