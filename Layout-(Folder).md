@@ -18,4 +18,4 @@ Buttons will be laid out differently on each deck.
 Each deck device connected to X-Plane will have a Layout assigned to it that will drive
 what it shows on each individual key and what each press on a key will do.
 
-If no Layout is provided for a deck, the deck is ignored.
+If no Layout is provided for a deck, a default page is loaded.
