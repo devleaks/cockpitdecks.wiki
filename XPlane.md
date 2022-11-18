@@ -1,10 +1,10 @@
-Cockpitdecks can be used as either a remote software, accessing X-Plane datarefs through X-Plane UDP interface,
-or as a XPPython3 plugin.
+# Cockpitdecks X-Plane Interface
 
-In the first case, the UDP version requires a little XPPython3 plugin to enable long press command,
+Cockpitdecks can be used as either a remote software, accessing X-Plane datarefs through X-Plane UDP interface,
+or as a XPPython3 plugin. In the first case, the UDP version requires a little XPPython3 plugin to enable long press command,
 not accessible through UDP.
 
-# Cockpitdecks X-Plane Interface
+
 
 ## X-Plane UDP Interface
 
