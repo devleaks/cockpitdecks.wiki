@@ -5,6 +5,9 @@ There is a limited number of button types.
 ![Airbus buttons](https://github.com/devleaks/cockpitdecks/blob/main/docs/images/ex3.png?raw=true)
 ![Airbus buttons](https://github.com/devleaks/cockpitdecks/blob/main/docs/images/ex2.png?raw=true)
 
+They are called Annunciator buttons. There are a few manufacturers of those annunciator buttons and switches.
+First design used incandescent lights. Recent design use LED lights.
+
 So Cockpitdecks made a special button icon type for Airbus-like buttons.
 
 This only affect the rendering of the button, not its function.
