@@ -23,7 +23,7 @@ To create an Airbus Button for a deck key, the following condition must meet:
 ```
   - index: 10
     type: push
-    airbus:
+    annunciator:
       display:
         text: "AVAIL"
         color: lime
@@ -33,7 +33,7 @@ To create an Airbus Button for a deck key, the following condition must meet:
         color: white
 ```
 
-The structured `airbus` attribute describes what the button display.
+The structured `annunciator ` attribute describes what the button display.
 
 Buttons that are reproduced by this type of rendering are:
 
@@ -42,7 +42,7 @@ Buttons that are reproduced by this type of rendering are:
 1. Smaller rectangular buttons with 3 light yellow LEDs and some text.
 
 Often, the function of the button is displayed above the button.
-This is the label of the button.
+This is the _label_ of the button.
 
 If the single physical button is used to display 2 independent informations,
 they are threated as 2 independent haves of the same button.
@@ -53,7 +53,7 @@ and optional frame around the label.
 If the single physical button is used to display a single information,
 it is simply called `display` and there is no `dual` attribute.
 
-Colors are limited to a small subset of possibilities.
+Colors are limited to a small subset of possibilities (called "aviation colors").
 The color of the text label on buttons has a special meaning in the Airbus cockpit and should remain standardized.
 
 Most of the time, each part of the button, `display` and `dual` if present,
@@ -63,31 +63,31 @@ is driven by a single dataref that tells whether the button is lit (ON) or not (
 
 ![Airbus Button Structure](https://github.com/devleaks/cockpitdecks/blob/main/docs/images/airbus-buttons.png)
 
-# Aibus, or Airbus Button
+# Annunciator, or Annunciator Button
 
 This is a no operation button, only used for display of information.
 It is equivalent to Button, or button type `none`, but with Airbus-type rendering.
 
-# Airbus Push Button
+# Annunciator Push Button
 
 This is equivalent to button type `push`, but with Airbus-type rendering.
 
-# Airbus Animate
+# Annunciator Animate
 
 This is equivalent to button type `animate`, but with Airbus-type rendering.
 Please note that currently the button is "animated" as a whole.
 There is no instance of button that only has `display` or `dual` part animated.
 (Although it could easily be programmed.)
 
-# Examples of Airbus Buttons
+# Examples of Annunciator Buttons
 
 ## Button Definitions
 ```
 name: Index
 buttons:
   - index: 0
-    type: airbus-push
-    airbus:
+    type: annunciator-push
+    annunciator:
       size: medium
       display:
         color: lime
@@ -97,11 +97,11 @@ buttons:
         color: white
         dataref-rpn: 1
   - index: 1
-    type: airbus-push
+    type: annunciator-push
     label: Small ECAM Button
     label-font: DIN Condensed Bold
     label-size: 17
-    airbus:
+    annunciator:
       size: small
       display:
         color: (255, 255, 102)
@@ -113,9 +113,9 @@ buttons:
         dataref-rpn: 1
 #    options: single_led
   - index: 2
-    type: airbus-animate
+    type: annunciator-animate
     name: ANIMATE
-    airbus:
+    annunciator:
       size: full
       display:
         text: "MASTER\nCAUT"
@@ -123,9 +123,9 @@ buttons:
         font: DIN Condensed Black.otf
     dataref-rpn: 0
   - index: 3
-    type: airbus-push
+    type: annunciator-push
     label: DOT Button
-    airbus:
+    annunciator:
       size: large
       display:
         color: white
@@ -138,8 +138,8 @@ buttons:
         framed: True
     options: dot
   - index: 4
-    type: airbus-push
-    airbus:
+    type: annunciator-push
+    annunciator:
       size: small
       display:
         text: "ON BAT"
@@ -148,8 +148,8 @@ buttons:
         size: 56
         dataref-rpn: 1
   - index: 5
-    type: airbus-push
-    airbus:
+    type: annunciator-push
+    annunciator:
       display:
         text: ""
       dual:
@@ -159,9 +159,9 @@ buttons:
         font: DIN Condensed Black.otf
         dataref-rpn: 1
   - index: 6
-    type: airbus-push
+    type: annunciator-push
     label: 1 LED Button
-    airbus:
+    annunciator:
       size: small
       display:
         color: (255, 255, 102)
@@ -173,8 +173,8 @@ buttons:
         dataref-rpn: 1
     options: single_led
   - index: 7
-    type: airbus-push
-    airbus:
+    type: annunciator-push
+    annunciator:
       display:
         text: "SQUIB"
         size: 56
@@ -188,9 +188,9 @@ buttons:
         dataref-rpn: 1
       options: sharp
   - index: 8
-    type: airbus
+    type: annunciator
     name: BATTERY
-    airbus:
+    annunciator:
       display:
         text: "${dataref-rpn}"
         color: white
@@ -201,8 +201,8 @@ buttons:
         text-format: "{:02.1f}"
     label: BAT 1
   - index: 9
-    type: airbus-push
-    airbus:
+    type: annunciator-push
+    annunciator:
       display:
         text: "AVAIL"
         color: lime
@@ -212,8 +212,8 @@ buttons:
         framed: True
         color: deepskyblue
   - index: 10
-    type: airbus-push
-    airbus:
+    type: annunciator-push
+    annunciator:
       display:
         text: "AVAIL"
         color: lime
@@ -224,8 +224,8 @@ buttons:
         dataref-rpn: 1
       options: no_blurr
   - index: 11
-    type: airbus
-    airbus:
+    type: annunciator
+    annunciator:
       size: full
       color: (200, 200, 200)
       display:
