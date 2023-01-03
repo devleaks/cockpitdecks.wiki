@@ -1,9 +1,10 @@
 The Button Index is a button definition attribute that designates a very precise button on a deck devices.
 
-# Egato Streamdecks
+# Elgato Streamdecks
 
 Elgato Streamdeck devices (Mini, MK, XL) have 6, 15, or 32 buttons.
 Button indices run from 0 to 5, 14, or 31 respectively.
+
 (I haven't had a chance to get a Streamdeck Plus. They would be managed very much like LoupedeckLive decks.)
 
 # Loupedeck LoupedeckLive
