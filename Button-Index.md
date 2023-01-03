@@ -11,7 +11,7 @@ Button indices run from 0 to 5, 14, or 31 respectively.
 Buttons square are labed 0 to 11.
 Side, vertical buttons are named and indexed left and right.
 Knobs are indexed knobTL, knobCL, knobBL for left-side knobs, and knobTR, knobCR, knobBR for right-side knobs.
-Bottom buttons are indexed B0 to B7. They can be colored, or off.
+Eight buttons at the bottom are indexed "circle" (for the first button), then B1 to B7. They can be colored, or off.
 
 # Berhinger X-Touch Mini
 
