@@ -104,6 +104,33 @@ The `annunciator` attribute contains all display information for the annunciator
         ...
 ```
 
+### Size
+
+Specifies the size of the annunciator. Valid sizes are:
+
+- Full
+- Large
+- Medium
+- Small
+
+Full and large are square annunciator.
+Full size make use of the whole button area.
+Large size insert the square annunciator in a frame that has the background color of the aircraft dashboard frame color.
+Medium is a 5x8 rectangular button that occupies the whole with of the button area.
+Small is a 1x2 rectangular button that occupies the whole with of the button area.
+
+They all match standard annunciator sizes.
+
+### Type
+
+Specifies how the annunciator parts are organized on the button.
+
+For each type, there will be a number of associated valid index values that need to be used
+for designate each part of the annunciator.
+
+For example, a `type: B` annonciator has 2 horizontal parts of equal size.
+They are named, or indexed by value `B0` for the top part, and `B1` for the bottom part.
+
 # Annunciator Part Attributes
 
 ```
@@ -115,5 +142,48 @@ The `annunciator` attribute contains all display information for the annunciator
           framed: true
           invert: blue
           dataref-rpn: 1
-
 ```
+
+The parts element is an dictionary of annunciator parts index with their name value (B0, B1, etc.)
+Each part has the following element:
+
+### text
+
+If present, this is the text that will be displayed on the button.
+If not present, cockpitdecks will search for a `led` attribute.
+
+### led
+
+If present, this is the drawing that will be displayed on the button.
+If not present, cockpitdecks will search for a `text` attribute.
+
+If no `text` or `led` attribute is found, cockpitdecks will report a warning the the part will not display anything.
+
+### color
+
+Color of the text or led when the annunciator part is ON.
+
+### off-color
+
+Color, optional. If provided, color of the text or led when the annunciator part is OFF.
+
+### invert
+
+Color, optional. If provided, color of the background of the part when the annunciator part is ON.
+
+Note: When the annunciator part is OFF, the background color is the color of the button.
+
+### framed
+
+Boolean, optional. If provided, frames the text to highlight it.
+
+### dataref
+
+String, optional. Name of the dataref that drives the annunciator part.
+
+### dataref-rpn
+
+String, optional. Formula in RPN that drives the annunciator part.
+
+Either `dataref` or `dataref-rpn` should be provided, not both.
+
