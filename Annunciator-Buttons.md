@@ -50,4 +50,70 @@ Multi-state annunciators may be created in a future release.
 
 # Annunciator Status
 
-The annunciator 
+The annunciator has either a single, button-level status that drives all parts, or a status per annunciator part.
+
+The status is determined by either a single dataref value, or by a dataref formula (Reverse Polish Notation formula).
+In all cases, the value returned by the single dataref or by the formula is compared to 0 (zero).
+Zero means the light is OFF, not lit. Different from zero means the light is ON.
+
+# Annunciator Attributes
+
+An annunciator only affect the representation of the button, its image, its displayed value.
+
+## Hosting Button Attributes
+
+```
+    type: annunciator
+    name: Demo
+    label: DEMO
+    label-color: white
+    label-size: 18
+    annunciator:
+        ...
+```
+
+### Type
+
+Specifies the button `type` for the button.
+
+To define a annunciator button type, the following types of annunciator buttons are provided:
+
+- Display only annunciator (`annunciator`, no command)
+- Single switch push button (On or Off, no more that 2 states, two commands, `annunciator-push`)
+- "Animated" push button (single Push on button, single command, `annunciator-animate`)
+
+"Animation" consists of _blinking_ annunciator part.
+
+### Other, common elements
+
+`label`, `label-color`, size, etc. are common to all buttons.
+
+Button icon and multi-icon attribute may **not** be present in the button definition.
+
+### Annunciators
+
+The `annunciator` attribute contains all display information for the annunciator.
+
+## Annunciator Attributes:
+
+```
+    annunciator:
+      size: full
+      type: B
+      parts:
+        ...
+```
+
+# Annunciator Part Attributes
+
+```
+      parts:
+        B1:
+          text: "ON"
+          color: white
+          font: DIN Condensed Black.otf
+          framed: true
+          invert: blue
+          dataref-rpn: 1
+
+```
