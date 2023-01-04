@@ -74,9 +74,9 @@ An annunciator only affect the representation of the button, its image, its disp
 
 ### Type
 
-Specifies the button `type` for the button.
+Specifies the button annunciator `type`.
 
-To define a annunciator button type, the following types of annunciator buttons are provided:
+To define a annunciator button, the following button types are provided:
 
 - Display only annunciator (`annunciator`, no command)
 - Single switch push button (On or Off, no more that 2 states, two commands, `annunciator-push`)
