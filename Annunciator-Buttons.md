@@ -382,4 +382,6 @@ buttons:
           dataref-rpn: 1
 ```
 
-## Annunciators
+## Annunciators Rendering
+
+![Annunciator Buttons Redenring](https://github.com/devleaks/cockpitdecks/blob/main/docs/images/ab-example.png?raw=true)
