@@ -17,7 +17,7 @@ We use 3 different annunciator sizes:
 # Annunciator Parts
 
 An annunciator button can be split into up to four "parts" that behave independently.
-There are 6 possible configuration for parts.
+There are 6 possible configurations for parts.
 
 - A configuration is a single annunciator part.
 - B and C configuration have 2 independent parts, either vertically or horizontally split.
