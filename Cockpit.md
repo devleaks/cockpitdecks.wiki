@@ -1,11 +1,11 @@
-The Cockpit is the highest level entity that contains all decks usable by X-Plane.
+The Cockpit contains all decks usable by X-Plane.
 
 When the pilot selects an aircraft in X-Plane,
-Cockpit will locate all deck configurations in the aicraft folder
+Cockpitdeck will locate all deck configurations in the aicraft folder
 and render Pages and Buttons on each deck.
-Cockpit orchestrate all decks and contains global configuration and options.
+The Cockpit orchestrate all decks and contains global configuration and options.
 
-Cockpit contain all individual configurations for
+The Cockpit contain all individual configurations for
 - [Streamdeck](https://github.com/devleaks/streamdecks/wiki/Streamdeck)s
 - [Loupedeck](https://github.com/devleaks/streamdecks/wiki/Loupedeck)s
 - [XTouchMini](https://github.com/devleaks/streamdecks/wiki/XTouchMini)s
