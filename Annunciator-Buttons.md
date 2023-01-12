@@ -14,6 +14,8 @@ We use 3 different annunciator sizes:
 - Medium rectangular (typically 5/8 inch x 1 inch)
 - Small rectangular (typically ½ inch x 1 inch)
 
+![Annunciator Sizes](https://github.com/devleaks/cockpitdecks/blob/main/docs/images/a-size.png?raw=true)
+
 # Annunciator Parts
 
 An annunciator button can be split into up to four "parts" that behave independently.
@@ -23,6 +25,8 @@ There are 6 possible configurations for parts.
 - B and C configuration have 2 independent parts, either vertically or horizontally split.
 - D and E configuration have 3 independent parts.
 - F configuration has 4 independent parts, 2 horizontally, 2 vertically.
+
+![Annunciator Parts](https://github.com/devleaks/cockpitdecks/blob/main/docs/images/a-parts.png?raw=true)
 
 # Annonciator Part
 
@@ -47,6 +51,8 @@ Currently, each annunciator part has a binary status: Either it is ON or OFF.
 There is currently no annonciator that has more than two states.
 
 Multi-state annunciators may be created in a future release.
+
+![Annunciator Buttons Redenring](https://github.com/devleaks/cockpitdecks/blob/main/docs/images/a-display.png?raw=true)
 
 # Annunciator Status
 
