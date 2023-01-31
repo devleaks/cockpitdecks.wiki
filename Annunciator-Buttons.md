@@ -132,7 +132,7 @@ They all match standard annunciator sizes.
 Specifies how the annunciator parts are organized on the button.
 
 For each type, there will be a number of associated valid index values that need to be used
-for designate each part of the annunciator.
+to designate each part of the annunciator.
 
 For example, a `type: B` annonciator has 2 horizontal parts of equal size.
 They are named, or indexed by value `B0` for the top part, and `B1` for the bottom part.
@@ -163,7 +163,7 @@ If not present, cockpitdecks will search for a `led` attribute.
 If present, this is the drawing that will be displayed on the button.
 If not present, cockpitdecks will search for a `text` attribute.
 
-If no `text` or `led` attribute is found, cockpitdecks will report a warning the the part will not display anything.
+If no `text` or `led` attribute is found, cockpitdecks will report a warning and the part will not display anything.
 
 ### color
 
@@ -181,7 +181,7 @@ Note: When the annunciator part is OFF, the background color is the color of the
 
 ### framed
 
-Boolean, optional. If provided, frames the text to highlight it.
+Boolean, optional. If provided, frames the text to highlight it. Has no effect on LED display.
 
 ### dataref
 
@@ -194,7 +194,6 @@ String, optional. Formula in RPN that drives the annunciator part.
 Either `dataref` or `dataref-rpn` should be provided, not both.
 
 # Example
-
 
 ## Defintions
 
