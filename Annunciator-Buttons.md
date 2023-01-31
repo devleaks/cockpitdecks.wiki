@@ -122,8 +122,8 @@ Specifies the size of the annunciator. Valid sizes are:
 Full and large are square annunciator.
 Full size make use of the whole button area.
 Large size insert the square annunciator in a frame that has the background color of the aircraft dashboard frame color.
-Medium is a 5x8 rectangular button that occupies the whole with of the button area.
-Small is a 1x2 rectangular button that occupies the whole with of the button area.
+Medium is a 5×8 rectangular button that occupies the whole with of the button area.
+Small is a 1×2 rectangular button that occupies the whole with of the button area.
 
 They all match standard annunciator sizes.
 
