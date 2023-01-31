@@ -395,6 +395,8 @@ buttons:
 
 Guards are little protections on top of some buttons to prevent pushing them inadvertently.
 
+![Guards](https://github.com/devleaks/cockpitdecks/blob/main/docs/images/guards.png?raw=true)
+
 Cockpitdeck has added a few guard design but gards are currently not used in practice.
 (They currently can only be open on first press to free the button access.
 They cannot be closed from the deck.
