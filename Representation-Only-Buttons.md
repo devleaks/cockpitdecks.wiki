@@ -88,7 +88,7 @@ A DataButton displays four informations:
 
 It aims at providing a dashboard-like single value highlighted in a deck key image, very much like common web dashboards.
 
-![[dashboard.png]]
+![[https://raw.githubusercontent.com/devleaks/cockpitdecks/main/i/dashboard.png]]
 
 # WeatherButton
 The WeatherButton is a special data button that displays METAR information in a small, graphical representation.
@@ -102,7 +102,7 @@ The WeatherButton is a special data button that displays METAR information in a 
     label-position: ct
 ```
 
-![[weather.png]]
+![[https://raw.githubusercontent.com/devleaks/cockpitdecks/main/i/weather.png]]
 
 > [!NOTE]
 > Currently, the station is hardcoded in the deck configuration file.
