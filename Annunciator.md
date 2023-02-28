@@ -18,7 +18,7 @@ Annunciators exits in 3 sizes:
 
 ##  Annunciator Type
 Annunciator can display from 1 to 4 different data. Depending on the *annunciator type*, data is displayed on two rows, in two colums.
-![[a-parts.png]]
+![[https://raw.githubusercontent.com/devleaks/cockpitdecks/main/i/a-parts.png]]
 
 Each portion of an annunciator that can be used to display information is called an (annunciator) *part*. In an annunciator of type A, there is only one part called A0. In an annunciator of type E, there are three parts, E0, E1, and E2, arranged like shown on the above illustration.
 
