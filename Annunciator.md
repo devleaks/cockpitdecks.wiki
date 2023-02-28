@@ -75,11 +75,11 @@ Each part is addressed by the name of the part: A0, B0, B1, etc. The content is 
 
 ## Text or LED
 The part definition must contain either a `text` attribute or a `led` attribute.
-![[a-data.png]]
+![[https://raw.githubusercontent.com/devleaks/cockpitdecks/main/i/a-data.png]]
 
 ## Status On - Off
 A part is either lit or not, On or Off. Either status can be represented by supplying background anf foreground colors.
-![[a-status.png]]
+![[https://raw.githubusercontent.com/devleaks/cockpitdecks/main/i/a-status.png]]
 
 ## Attributes
 
@@ -110,10 +110,10 @@ A part is either lit or not, On or Off. Either status can be represented by supp
 There are two styles of annunciators. Both are named after major brands of annunciator manufacturer.
 
 The first style is *Korry* (letter `k`), where the annunciator appears like a translucent window with back light. When the annunciator is not lit, the text or drawing is slightly readable on the display. When lit, the light appears to glow.
-![[korry.png]]
+![[https://raw.githubusercontent.com/devleaks/cockpitdecks/main/i/korry.png]]
 
 The second style is *Vivisun* (letter `v`). When the annunciator is not lit, it has the color of the button (usually black). Displays on a Vivisun annunciator are sharp, very much like a "retina display" (high resolution display).
-![[vivisun.png]]
+![[https://raw.githubusercontent.com/devleaks/cockpitdecks/main/i/vivisun.png]]
 
 Both styles truthfully reproduce keys on decks. Combined with the adjustment of the intensity of the deck back light, they provide a real immersive experience.
 
