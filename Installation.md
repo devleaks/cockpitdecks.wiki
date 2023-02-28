@@ -5,7 +5,7 @@ The second method installs Cockpitdecks as a X-Plane Python plugin and use the p
 The first method of operation is preferred because of the way X-Plane manages threads of execution, however the second method of operation is available too.
 
 
-![[setup.png]]
+![[https://raw.githubusercontent.com/devleaks/cockpitdecks/main/i/setup.png]]
 
 ## X-Plane UDP Connection
 The first method is connecting Cockpitdecks to X-Plane through X-Plane's UDP ports.
