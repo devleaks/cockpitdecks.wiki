@@ -1,13 +1,10 @@
-### Welcome to Cockpit Deck
+Cockpitdecks is a set of python scripts to use external physical decks connected to the computer with X-Plane flight simulator.
 
-Cockpit Deck (or Cockpitdeck) is a software package written in python to interface
-
-- Elgato Stream Decks
+External decks include the following make and models:
+- Elgato Streamdeck small, Mk.2, and XL
 - Loupedeck LoupedeckLive
-- Behringer XTouch Mini
+- Berhinger X-Touch Mini
 
-with X-Plane flight simulator.
+Cockpitdecks can be used on the same computer as X-Plane, or from a remote computer, networked connected to X-Plane.
 
-The project is in active development.
-
-To browse this documentation, let's start with the [Cockpit](https://github.com/devleaks/cockpitdecks/wiki/Cockpit).
+In Cockpitdecks, the [[Cockpit]] holds all your decks.
