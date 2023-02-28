@@ -30,7 +30,7 @@ Optional. Default label size. Cockpitdecks manipulates icon 256x256 pixels.
 Optional. Default page name in layout. Default to `index`.
 
 # Deck Layout
-The [[Layout]] is a collection of [[Page|Pages]] that will be used and displayed on the deck device.
+The [[Layout]] is a collection of [[Pages|Page]] that will be used and displayed on the deck device.
 A Layout is a folder in the `deckconfig` folder.
 
 ```
