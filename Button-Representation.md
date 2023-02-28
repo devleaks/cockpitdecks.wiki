@@ -87,7 +87,7 @@ Valid modes are:
 3. Spread
 
 # Annunciator
-Annunciators are special type of button display. There is a [[Annunciator|dedicated page]] for them.
+Annunciators are special type of button display. There is a [[dedicated page|Annunciator]] for them.
 
 ```yaml
 annunciator:
