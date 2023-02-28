@@ -3,7 +3,7 @@ For a given button on a deck, the action that the button will be able to carry o
 
 # No Activation
 `type: none`
-Button with no activation are button used for [[Representation-Only Buttons|display purpose only]].
+Button with no activation are button used for [[display purpose only|Representation-Only Buttons]].
 
 ## Status
 In spite of having no activation, the button maintain an internal state.
