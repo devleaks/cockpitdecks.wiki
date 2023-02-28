@@ -24,9 +24,9 @@ The button *Representation* page describes attributes specific to the display of
 # Button (Common) Attributes
 
 ## Button Index
-Each «Button» on a deck is designated by its [[Button Index|Index]].
+Each «Button» on a deck is designated by its [[Index|Button Index]].
 On a given Page, the Index of a button must be unique on that Page since it addresses a very precise key, knob or slider on the deck.
-Depending on the model of deck, buttons have  [[Button Index|coded named index]].
+Depending on the model of deck, buttons have  [[coded named index|Button Index]].
 On a simple deck with a number of similar keys, the index of a button is its ordering number: 0, 1, 2... until the number of keys is reached. On a more complex deck, with button and knobs, knobs may be indexed with name like knob0, knob1, knob2... until the number of knobs is reached.
 The Index of a button is a mandatory parameter of the Button definition. There is no default value.
 
@@ -38,7 +38,7 @@ If no name is provided, a unique, long, technical name is created from deck name
 ## Button Type
 Mandatory. The type of a button defines what the button will do and how it will be used.
 
-The [[Button Activation|button activation]] describe button-type specific attributes. In other words, depending on the value of the type attribute, other button defining attributes will be expected.
+The [[button activation|Button Activation]] describe button-type specific attributes. In other words, depending on the value of the type attribute, other button defining attributes will be expected.
 
 ## Button Label
 The label of a button is a short reminder of what the button does. The text of the label is laid over the button image if any. The labelling of a button uses the following attributes:
