@@ -45,11 +45,11 @@ Resources are other images, and texts used in Cockpitdecks
 Docs folder may contain documentation files, like explanatory images, and descriptive texts. Simpler text or markdown files are preferred.
 ### Layout Folders
 Following the above folder, there will be one folder per layout for a deck.
-[[Layout|Layout folders]] are explained separately.
+[[Layout folders|Layout]] are explained separately.
 
 # Config.yaml File
 
-The file named `config.yaml` in the `deckconfig` folder contains declarations for each [[Deck|deck]] that will be used and global, aicraft-level attributes.
+The file named `config.yaml` in the `deckconfig` folder contains declarations for each [[deck|Deck]] that will be used and global, aicraft-level attributes.
 
 ```
 # Definition of decks for Toliss A321
