@@ -38,7 +38,7 @@ If no color is uspplied, keys are left as they are, or blackened.
 The default value of some attributes (like font, colors, and sizes) if fetched at the Layout level.
 
 # Buttons
-The `buttons` attributes contains all [[Button|button definitions]].
+The `buttons` attributes contains all [[button definitions|Button]].
 
 # Default Page
 If no Page is found in the Layout folder, Cockpit deck will create a default page which consists of a logo displayed on the deck (if the deck is capable of displaying images).
