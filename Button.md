@@ -55,10 +55,10 @@ Note: The Button Label should not be confused with Button Text. The Label exist 
 The Button Text is a text that is part of the Button display.
 
 #### Label Color
-See [[Cockpitdeck Resources#Colors|Colors]].
+See [[Colors|Cockpitdeck Resources#Colors]].
 
 #### Label Font
-See [[Cockpitdeck Resources#Fonts|Fonts]].
+See [[Fonts|Cockpitdeck Resources#Fonts]].
 
 #### Label Size
 In pixels. Internally, Cockpitdecks uses 256 × 256 pixel images.
@@ -128,11 +128,11 @@ If a button'sactivation is not valid, a small red triangle appears in the lower 
 
 # Button Activation
 
-The `type` attribute of a button determine [[Button Activation|how the button will behave]], what it will do when pressed, turned or slid.
+The `type` attribute of a button determine [[how the button will behave|Button Activation]], what it will do when pressed, turned or slid.
 
 # Button Representation
 
-The representation of a Button determine [[Button Representation|how and what the button will display]] on the deck device. This depends on the capabilities of the button on the deck: LED, image, colored led button, sound...
+The representation of a Button determine [[how and what the button will display|Button Representation]] on the deck device. This depends on the capabilities of the button on the deck: LED, image, colored led button, sound...
 The representation of a button is determined by *the presence of a special attribute in the definition of the button*.
 For example, if a button definition contains an attribute named `annunciator`, the button representation will be an Annunciator. A button can only define one representation. Otherwise, a warning is reported and the button is ignored.
 
