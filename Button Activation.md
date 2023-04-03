@@ -4,7 +4,7 @@ Each activation below list configuration attributes and internal values it maint
 
 # No Activation
 `type: none`
-Button with no activation are button used for ![[display purpose only|Button Value]].
+Button with no activation are button used for [[display purpose only|Button Value]].
 
 ## Status
 In spite of having no activation, the button maintain an internal state.

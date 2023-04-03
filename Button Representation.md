@@ -138,7 +138,7 @@ Valid modes are:
 The value of the button determine how many leds will be displayed.
 
 # Annunciator
-Annunciators are special type of button display. There is a ![[dedicated page|Annunciator]] for them.
+Annunciators are special type of button display. There is a [[dedicated page|Annunciator]] for them.
 
 ```yaml
 annunciator:
@@ -152,7 +152,7 @@ annunciator:
 
 # Switches
 
-![[Switches|Drawn Buttons#Switch]] are drawings often used by OnOff activations that can be used in replacement of icons.
+[[Switches|Drawn Buttons#Switch]] are drawings often used by OnOff activations that can be used in replacement of icons.
 
 *Switches* is a drawing of a simple two or three-way switch.
 *Circular switches* are multi-value rotation switches or selectors.

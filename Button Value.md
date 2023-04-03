@@ -1,4 +1,4 @@
-A Button can have 0, 1, or more than one value in the special case of ![[annunciators|Annunciator]] or side buttons. Activations and Representations of the button knows how to manage the different values.
+A Button can have 0, 1, or more than one value in the special case of [[annunciators|Annunciator]] or side buttons. Activations and Representations of the button knows how to manage the different values.
 
 Each value of a button is None or a numeric value (floating point number). If a button has several values, its value is a list of individual values, each individual value being a number.
 

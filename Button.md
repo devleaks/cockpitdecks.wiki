@@ -24,9 +24,9 @@ The button *Representation* page describes attributes specific to the display of
 # Button (Common) Attributes
 
 ## Button Index
-Each «Button» on a deck is designated by its ![[Index|Button Index]].
+Each «Button» on a deck is designated by its [[Index|Button Index]].
 On a given Page, the Index of a button must be unique on that Page since it addresses a very precise key, knob or slider on the deck.
-Depending on the model of deck, buttons have  ![[coded named index|Button Index]].
+Depending on the model of deck, buttons have  [[coded named index|Button Index]].
 On a simple deck with a number of similar keys, the index of a button is its ordering number: 0, 1, 2... until the number of keys is reached. On a more complex deck, with button and knobs, knobs may be indexed with name like knob0, knob1, knob2... until the number of knobs is reached.
 The Index of a button is a mandatory parameter of the Button definition. There is no default value.
 
@@ -38,7 +38,7 @@ If no name is provided, a unique, long, technical name is created from deck name
 ## Button Type
 Mandatory. The type of a button defines what the button will do and how it will be used.
 
-The ![[button activation|Button Activation]] describe button-type specific attributes. In other words, depending on the value of the type attribute, other button defining attributes will be expected.
+The [[button activation|Button Activation]] describe button-type specific attributes. In other words, depending on the value of the type attribute, other button defining attributes will be expected.
 
 ## Button Label
 The label of a button is a short reminder of what the button does. The text of the label is laid over the button image if any. The labelling of a button uses the following attributes:
@@ -55,10 +55,10 @@ Note: The Button Label should not be confused with Button Text. The Label exist 
 The Button Text is a text that is part of the Button display.
 
 #### Label Color
-See ![[Colors|Cockpitdeck Resources#Colors]].
+See [[Colors|Cockpitdeck Resources#Colors]].
 
 #### Label Font
-See ![[Fonts|Cockpitdeck Resources#Fonts]].
+See [[Fonts|Cockpitdeck Resources#Fonts]].
 
 #### Label Size
 In pixels. Internally, Cockpitdecks uses 256 × 256 pixel images.
@@ -78,7 +78,7 @@ Note: A Text string value is not a formula and is not evaluated. Above strings a
 
 # Button Value
 A Button has a value that is maintained and used mainly for representation.
-Please head ![[here|Button Value]] for glory details about a button's value computation.
+Please head [[here|Button Value]] for glory details about a button's value computation.
 
 ## Button Initial Value
 A Button can force its first, initial value to set its startup or original state.
@@ -101,11 +101,11 @@ Each button maintain its internal state: How many times it is pressed, released,
 
 # Button Activation
 
-The `type` attribute of a button determine ![[how the button will behave|Button Activation]], what it will do when pressed, turned or slid.
+The `type` attribute of a button determine [[how the button will behave|Button Activation]], what it will do when pressed, turned or slid.
 
 # Button Representation
 
-The representation of a Button determine ![[how and what the button will display|Button Representation]] on the deck device. This depends on the capabilities of the button on the deck: LED, image, colored led button, sound...
+The representation of a Button determine [[how and what the button will display|Button Representation]] on the deck device. This depends on the capabilities of the button on the deck: LED, image, colored led button, sound...
 The representation of a button is determined by *the presence of a special attribute in the definition of the button*.
 For example, if a button definition contains an attribute named `annunciator`, the button representation will be an [[Annunciator]]. A button can only define one representation in its definition. Otherwise, a warning is reported and the button is ignored.
 
@@ -121,5 +121,5 @@ Each button has an `describe()` method that prints in plain English what the but
 Each button has an `inspect()` method that exposes internal values and state.
 The inspect method takes one parameter that determine what is displayed when invoked.
 
-These methods can be invoked from the ![[Inspect|Button Activations for Developers#ButtonInspect]] button.
+These methods can be invoked from the [[Inspect|Button Activations for Developers#ButtonInspect]] button.
 

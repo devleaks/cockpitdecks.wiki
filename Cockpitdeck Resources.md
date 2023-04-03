@@ -1,7 +1,7 @@
 The following resources are common to all buttons.
 
 # Colors
-Color can either be expressed by their name, ![[as defined in the Python PILLOW package|pillow color names.png]], or by a tuple of 3 or 4 values, representing red, green, blue, and optionally the transparency.
+Color can either be expressed by their name, [[as defined in the Python PILLOW package|pillow color names.png]], or by a tuple of 3 or 4 values, representing red, green, blue, and optionally the transparency.
 All values should be in the [0..255] range. For colors, 0 is black, 255 is pure color; for transparency, 0 is transparent, 255 is opaque.
 
 ```
