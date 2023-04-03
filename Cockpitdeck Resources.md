@@ -1,14 +1,17 @@
 The following resources are common to all buttons.
 
 # Colors
-Color can either be expressed by their name, as defined in the Python PILLOW package, or by a tuple of 3 or 4 values, representing red, green, blue, and optionally the transparency.
-All values should be in the [0..100] range. For transparency, 0 means transparent, 100 means opaque.
+Color can either be expressed by their name, ![[as defined in the Python PILLOW package|pillow color names.png]], or by a tuple of 3 or 4 values, representing red, green, blue, and optionally the transparency.
+All values should be in the [0..255] range. For colors, 0 is black, 255 is pure color; for transparency, 0 is transparent, 255 is opaque.
 
 ```
-    icon-color: (100, 40, 40)
+    icon-color: (100, 40, 40, 200)
     label-color: darkorange
-    text-color: blue
+    text-color: mediumaquamarine
 ```
+
+# Number Formatting
+Cockpitdecks uses the same convention as [python number to text formatting](https://docs.python.org/3/library/string.html#format-examples).
 
 # Fonts
 Font files need to be placed in the `deckconfig/fonts` folder.
@@ -40,3 +43,14 @@ A few wallpaper images are used for display on idle deck.
 
 # Documentation
 Documentation of the aircraft decks can be placed in the folder `deckconfig/docs` or in the folder  `deckconfig/resources` in a textual form (including markdown), or as PDF.
+
+# Yaml
+All configuration files are Yaml formatted. Yaml is simple, structured, and readable.
+Yaml is loaded and interpreted by the python Yaml loader. User must be aware that some *keywords* are sometimes interpreted by some loader. To prevent this interpretation, keywords should be placed between quotes.
+For example:
+`variable: on`
+will be interpreted as boolean value *true*.
+`variable: "on"`
+will be interpreted as string `on`.
+The following keywords have been noticeably discovered:
+on, off, true, false, yes, no (all mapped to Boolean values True or False).

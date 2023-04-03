@@ -1,5 +1,5 @@
 A Page is a collection of button definitions that will be installed and used on the deck at a given moment.
-A deck displays one Page of buttons and allow end-users to press them to trigger actions. Actions to be performed a defined in the button definition, together with the appearance of the button on the deck. The appearance of the button is constrained by the ability of the deck: Image icon, LED, colored LED, or sometimes, no display at all.
+A deck displays one Page of buttons and allow end-users to press them to trigger actions. Actions to be performed a defined in the button definition, together with the appearance of the button on the deck. The appearance of the button is constrained by the ability of the deck: Image icon, LED, colored LED, or sometimes, or, sometimes, no display at all.
 
 ## Attributes
 A Page contains the following attributes:
@@ -38,7 +38,7 @@ If no color is uspplied, keys are left as they are, or blackened.
 The default value of some attributes (like font, colors, and sizes) if fetched at the Layout level.
 
 # Buttons
-The `buttons` attributes contains all [[button definitions|Button]].
+The `buttons` attributes contains all ![[button definitions|Button]].
 
 # Default Page
 If no Page is found in the Layout folder, Cockpit deck will create a default page which consists of a logo displayed on the deck (if the deck is capable of displaying images).

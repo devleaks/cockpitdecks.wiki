@@ -1,4 +1,4 @@
-An Annunciator is a special image that can be used for display on a deck key.
+An Annunciator is a special image used for display on a deck key.
 
 An Annunciator image is build dynamically from its definition and from data coming from X-Plane. Airbus airliners extensively use annunciator buttons.
 
@@ -6,8 +6,9 @@ Annunciator do not specify what they do, this is done by the button activation d
 
 On a deck, the representation of keys that accepts images can either be
 1. One or more icons, the icon being displayed at a given moment is determined by data provided by X-Plane,
-2. An Annunciator, which is an alternate image, dynamically built from a definition and data provided by X-Plane or button status.
-(It is either an icon (from a set) or an annunciator, but not both.)
+2. A switch, which is a dynamically built image of a switch or circular switch,
+3. An Annunciator, which is an alternate image, dynamically built from a definition and data provided by X-Plane or button status.
+(It is either an icon (from a set) or a switch or an annunciator.)
 
 # Annunciator Shapes and Sizes
 ## Annunciator Sizes
@@ -15,9 +16,10 @@ Annunciators exits in 3 sizes:
 1. Large, square 1in × 1in.
 2. Medium, rectangular, 5/8in × 1in, or smaller but in the 5:8 ratio.
 3. Small, rectangular, 1/2in × 1in, or smaller but in the 1:2 ratio. (Or sometimes 3:8 ratio.)
+Given the limited size of deck key images (typically less that 100 pixels), annunciator always occupy the maximum space on the key. However, the above size of the annunciator govern the aspect ratio of the image: 1:1, 5:8, 1:2.
 
 ##  Annunciator Type
-Annunciator can display from 1 to 4 different data. Depending on the *annunciator type*, data is displayed on two rows, in two colums.
+Annunciator can display from 1 to 4 different data or information on a single key. Depending on the *annunciator type*, data is displayed on two rows, in two colums.
 ![[https://raw.githubusercontent.com/devleaks/cockpitdecks/main/i/a-parts.png]]
 
 Each portion of an annunciator that can be used to display information is called an (annunciator) *part*. In an annunciator of type A, there is only one part called A0. In an annunciator of type E, there are three parts, E0, E1, and E2, arranged like shown on the above illustration.
@@ -57,7 +59,7 @@ The Annunciator defintion starts at the `annunciator:` attribute.
 
 ## Attributes
 ### type
-Code letter from A to F to specify how znnunciator parts are organised on the annunciator.
+Code letter from A to F to specify how annunciator parts are organised on the annunciator.
 ### size
 Annunciator size: large, medium or small. Full size is a large size that occupies the whole square button. Size mini exists but is practically not used.
 ### parts
@@ -78,7 +80,7 @@ The part definition must contain either a `text` attribute or a `led` attribute.
 ![[https://raw.githubusercontent.com/devleaks/cockpitdecks/main/i/a-data.png]]
 
 ## Status On - Off
-A part is either lit or not, On or Off. Either status can be represented by supplying background anf foreground colors.
+A part is either lit or not, On or Off. Either status can be represented by supplying background and foreground colors.
 ![[https://raw.githubusercontent.com/devleaks/cockpitdecks/main/i/a-status.png]]
 
 ## Attributes
@@ -107,14 +109,27 @@ A part is either lit or not, On or Off. Either status can be represented by supp
 
 
 ## Annunciator Style
-There are two styles of annunciators. Both are named after major brands of annunciator manufacturer.
+There are two styles of annunciators. Both are named after major brands of annunciator manufacturer. Annunciators appears differently according to their style.
 
-The first style is *Korry* (letter `k`), where the annunciator appears like a translucent window with back light. When the annunciator is not lit, the text or drawing is slightly readable on the display. When lit, the light appears to glow.
-![[https://raw.githubusercontent.com/devleaks/cockpitdecks/main/i/korry.png]]
+The first style is *Korry* (`annunciator-style: k`), where the annunciator appears like a translucent window with back light. When the annunciator is not lit, the text or drawing is slightly readable on the display. When lit, the text appears to glow.
+![[https://raw.githubusercontent.com/devleaks/cockpitdecks/main/i/korry.png]]![[https://raw.githubusercontent.com/devleaks/cockpitdecks/main/i/korry-glow.png]]
 
-The second style is *Vivisun* (letter `v`). When the annunciator is not lit, it has the color of the button (usually black). Displays on a Vivisun annunciator are sharp, very much like a "retina display" (high resolution display).
+The second style is *Vivisun* (`annunciator-style: v`). When the annunciator is not lit, it has the color of the button (usually black) and no text is readable. When lit, displays on a Vivisun annunciator are sharp, very much like a "retina display" (high resolution display).
 ![[https://raw.githubusercontent.com/devleaks/cockpitdecks/main/i/vivisun.png]]
 
 Both styles truthfully reproduce keys on decks. Combined with the adjustment of the intensity of the deck back light, they provide a real immersive experience.
+`annnunciator-style` can be defined at the Cockpit, Deck, or Page level.
 
-Annunciator style (`annnunciator-style`) can be defined at the Cockpit, Deck, or Page level.
+# Guard
+Annunciators can optionally be protected by plastic cover guards.
+![[https://raw.githubusercontent.com/devleaks/cockpitdecks/main/i/guards.png]]
+## Attributes
+`dateref`
+Dataref path to value driving the guard status (open or protected).
+`type`
+Cover or grid
+`color`
+Color of guard. Defaults to red.
+Translucent color (with alpha, or transparency channel) can be supplied.
+`color: (255, 0, 0, 100)`
+Is a translucent red color (r,g,b,a), a=0=transparent, a=255=full opaque.

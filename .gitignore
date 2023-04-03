@@ -39,3 +39,5 @@ pip-log.txt
 pip-delete-this-directory.txt
 
 .obsidian/
+.trash/
+images/

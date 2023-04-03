@@ -1,6 +1,6 @@
 A Deck represents a physical deck device connected to the computer, be it a
 - Elgato Stream Deck, 
-- Loupedeck Loupredeck Live, or
+- Loupedeck Loupedeck Live, or
 - Berhinger X-Touch Mini,
 a device that will be used to interact with the X-Plane flight simulator.
 
@@ -19,7 +19,7 @@ Mandatory. Name of the deck.
 `type: streamdeck`
 Optional. Type of deck. The type of a deck is found automagically.
 `layout: sd15`
-Optional. Name of the layout for this deck. Default to `default`
+Optional. Name of the layout for this deck. Default to `default`.
 `brightness: 80`
 Optional. Overall brightness of deck. Default to 100%.
 `default-label-font: DIN Medium.ttf`
@@ -30,7 +30,7 @@ Optional. Default label size. Cockpitdecks manipulates icon 256x256 pixels.
 Optional. Default page name in layout. Default to `index`.
 
 # Deck Layout
-The [[Layout]] is a collection of [[Pages|Page]] that will be used and displayed on the deck device.
+The [[Layout]] is a collection of ![[Pages|Page]] that will be used and displayed on the deck device.
 A Layout is a folder in the `deckconfig` folder.
 
 ```
@@ -48,3 +48,4 @@ XPlaneAircraftFolder
 ```
 
 The deck definition should contain a `layout` attribute that indicates which layout will be used for that deck. The default layout name, if not indicated is `default`. If no layout is found for the deck, a default, minimal layout is created.
+A layout is a collection of pages. A deck can display different pages. On a given page, it is possible to assign a button to « change page », to load another page.

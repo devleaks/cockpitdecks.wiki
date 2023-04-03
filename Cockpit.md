@@ -1,6 +1,6 @@
 The Cockpit is the container entity of Cockpitdecks. For a given aircraft, it locates deck definitions, loads them and prepares each deck for use with X-Plane.
 
-# Folders
+# Configurations
 
 Decks are particular to an aircraft. Cockpitdeck will look for a folder named `deckconfig` in the folder of that aircraft.
 
@@ -45,11 +45,11 @@ Resources are other images, and texts used in Cockpitdecks
 Docs folder may contain documentation files, like explanatory images, and descriptive texts. Simpler text or markdown files are preferred.
 ### Layout Folders
 Following the above folder, there will be one folder per layout for a deck.
-[[Layout folders|Layout]] are explained separately.
+![[Layout folders|Layout]] are explained separately.
 
 # Config.yaml File
 
-The file named `config.yaml` in the `deckconfig` folder contains declarations for each [[deck|Deck]] that will be used and global, aicraft-level attributes.
+The file named `config.yaml` in the `deckconfig` folder contains declarations for each ![[deck|Deck]] that will be used and global, aicraft-level attributes.
 
 ```
 # Definition of decks for Toliss A321
@@ -86,7 +86,7 @@ Name of default values of several parameters, defined at the aircraft-level. The
 If no aircraft-level global parameter values are not provided, Cockpitdecks will use its own internal default values.
 
 ### decks
-A list of deck structure, one per [[Deck|deck]].
+A list of deck structure, one per ![[deck|Deck]].
 
 # Secret.yaml File
 The secret.yaml file contains the serial numbers of your connected decks.

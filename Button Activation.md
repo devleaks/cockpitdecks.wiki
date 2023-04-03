@@ -1,9 +1,10 @@
 In the definition of the button, the `type` attribute determine what the button will do.
 For a given button on a deck, the action that the button will be able to carry over is limited to a set of valid types. A push button is not capable of rotations of an encoder.
+Each activation below list configuration attributes and internal values it maintains. Numeric internal values are accessible as `${state:variable-name}` in formula.
 
 # No Activation
 `type: none`
-Button with no activation are button used for [[display purpose only|Representation-Only Buttons]].
+Button with no activation are button used for ![[display purpose only|Button Value]].
 
 ## Status
 In spite of having no activation, the button maintain an internal state.
@@ -13,14 +14,15 @@ In spite of having no activation, the button maintain an internal state.
 `previous_value`
 `current_value`
 `guarded`
+`managed`
 
 # LoadPage
 `type: page`
-When the button is press, a deck will load a page.
+When the button is pressed, a deck will load a page of buttons.
 
 ## Attributes
 `page`
-Mandatory. Name of the page to load.
+Mandatory. Name of the page to load. The page must be in the Layout of the target deck.
 `remote_deck`
 Optional. If present, will load the page on the target deck.
 
@@ -30,21 +32,25 @@ Optional. If present, will load the page on the target deck.
 # Reload
 `type: reload`
 No option. Provoke the reload of all decks from initialisation.
-The procedure first gracefull terminates the current setup, and then reloads the new one.
-If a page different than the home page was currently loaded, the process will try to reload the same page if available.
-(Please note that reloading decks is a complex process, since it involves the reset of all devices, reloading all configurations, and displaying pages as they used to be, if still present. The button that triggered the Reload will be distroyed in the process, and re-created if necessary.)
+The procedure first gracefull terminates the current setup, and then reloads the setup.
+If a page different than the home page was currently loaded, the process will try to reload the same page if available in the new setup.
+This is mainly used during development process to create buttons, alter their appearance and re-load the configuration to see the changes.
+(Please note that reloading decks is a complex process, since it involves the reset of all devices, reloading all configurations, and displaying pages as they used to be, if still present.)
 
 # Inspect
 `type: inspect`
 No option. Provoke the output of information for all buttons of all pages or all decks.
 Mainly for development purpose.
+Inspection always starts at the Cockpit level and may or may not crawl down into its constituting parts like decks, layouts, pages, and buttons.
 
 ## Attributes
 `what`
 Optional. A keyword that indicates what should be inspected when the button is pressed. Default value is `status`. Possible values are:
 - `status`: display all cockpit, decks, pages, button statuses.
-- `threads`: list all running threads.
+- `threads`: list all running threads. Stops at the deck level.
 - `value`: display button values.
+- `datarefs`: display button dataref values.
+- `what`: describe what the button does (activation) and how it renders (representation).
 
 # Stop
 `type: stop`
@@ -56,17 +62,38 @@ Push button.
 
 ## Attributes
 `command`
-X-Plane command that is executed each time the button is pressed.
+Mandatory. X-Plane command that is executed each time the button is pressed.
+
+> [!NOTE]
+> Command is a mandatory parameter but if no command is necessary a command placeholder value can be used. Command placeholder value are any of the following string:
+> `none, noop, no-operation, no-command, do-nothing`
+> They all are ignored and do not trigger any activity in X-Plane.
+> 
+
+## Options
+`auto-repeat`
+Auto repeat command at specified pace while the button remains pressed.
+`auto-repeat` option accepts a couple of optional values:
+`delay`: Time (in second) after which the auto-repeat starts, default to 1 second.
+`speed`: Time (in second) between 2 executions of the command.
+
+```
+	options: auto-repeat=3/0.5,dot
+```
+
+Auto-repeat will start 3 second after the button was pressed, the command will auto-repeat every 0.5 seconds, twice per second. (`dot` option also set for other purpose.)
 
 # Longpress
 `type: longpress`
 Push button that will carry the command as long as the button will remain pressed.
 
+Long press command should not be confused with auto-repeat commands. A Longpress command in one command that is executed once as long as the button remain pressed. An auto-repeat command is the same command that is executed several times at regular interval (typically once every 0.2 seconds, 5 times per second) as long as the button is pressed.
+
 ## Attributes
 `command`
-X-Plane command that is executed while the button is pressed.
+Mandatory. X-Plane command that is executed while the button is pressed.
 X-Plane will issue a `beginCommand` when the button is pressed and a `endCommand` when released.
-Please note that the USA of longpress command needs the addition of a little plugin to circumvent X-Plane UDP limitations.
+(Please note that the use of longpress command needs the addition of a little plugin to circumvent X-Plane UDP limitations when used through UDP.)
 
 # OnOff
 `type: onoff`
@@ -74,9 +101,11 @@ Push button.
 
 ## Attributes
 `commands`
-X-Plane commands that are executed alternatively.
+Optional pair of X-Plane commands that are executed alternatively. Two commands must be supplied, but the same command can be provided twice.
 `set-dataref`
 Optional dataref to set On(=1) or Off (=0).
+
+Either attribute can be set or both. In the latter case, the command is first executed and then the dataref is set.
 
 # UpDown
 `type: updown`
@@ -92,6 +121,8 @@ If an initial value is supplied, it's sign indicated how the value will evolve.
 For example, if the initial value is 1, the next value will be 2 (go up). If the initial value is -1, the initial value will be set to 1, but the next value will be zero (go down).
 `set-dataref`
 Optional dataref to set the value of the current stop.
+
+Very much like On/Off activation either `commands` or `set-dataref` can be supplied or both.
 
 # Encoder
 `Type: encoder`
@@ -118,7 +149,7 @@ An EncoderPush has 3 commands:
 
 # EncoderOnOff
 `type: encoder-push`
-An EncoderPush is the combination of an Encoder and an OnOff button.
+An EncoderOnOff is the combination of an Encoder and an OnOff button.
 
 ## Attributes
 `commands`
@@ -127,6 +158,16 @@ An EncoderPush has 4 commands:
 2. Second command gets executed when it is ON, to turn it OFF
 3. Third command gets executed when encoder is turned clockwise
 4. Fourth command gets executed when encoder is turned counterclockwise
+
+`options: dual`
+With option `dual`, the activation uses two more commands.
+1. First command gets executed when it is OFF, to turn it ON
+2. Second command gets executed when it is ON, to turn it OFF
+3. Third command gets executed when encoder is turned clockwise and ON
+4. Fourth command gets executed when encoder is turned counterclockwise and ON
+5. Third command gets executed when encoder is turned clockwise and OFF
+6. Fourth command gets executed when encoder is turned counterclockwise and OFF.
+
 
 # EncoderLongPush
 `commands`
@@ -142,15 +183,19 @@ An EncoderValue is an Encoder that increases or decrease an internal value each 
 
 ## Attributes
 `initial-value`
-Initial value.
+Initial value. Default to 0.
 `step`
 Amount of value increase or decrease.
+`stepxl`
+Alternate value for step increase or decrease. If the encoder is capable of push action, the push action will switch between the `step` and `stepxl` values.
+`min`
+Minimal value.
+`max`
+Maximal value.
 `formula`
-Optional. Formula to transform the `${button-value}` before it is sent to the dataref.
+Optional. Formula to transform the `${button-value}` *before* it is sent to the dataref.
 `set-dataref`
-Optional dataref to set to the value of the computed value.
-
-**TODO: Also: step, min, max**
+Optional dataref to set to the value of the computed value. The value is sent right away, after each encoder activation.
 
 # Slider
 `type: slider`
@@ -160,7 +205,7 @@ A Slider is a one dimensional cursor that produces a continuous value within a r
 `set-dataref`
 Optional. Dataref to write the value to, if present.
 `formula`
-Optional. Formula to transform the `${button-value}` (value produced by the slider) before it is sent to the dataref.
+Optional. Formula to transform the `${button-value}` (value produced by the slider) *before* it is sent to the dataref.
 
 # Swipe
 `type: swipe`
@@ -182,5 +227,5 @@ pos_end:
 
 
 # Activation Validity
-Each Activation has a `is_valid()` method that checks whether all necessary attributes or parameters are available to it.
-Each Activation also has a `inspect()` method that displays and explains what it does. The keyword for displaying activation is `what`.
+Each Activation has a `is_valid()` method that checks whether all necessary attributes or parameters are available to it. The inspect keyword to trigger button validity inspection is `valid`.
+Each Activation also has a `describe()` method that displays and explains what it does. The inspect keyword for displaying activation description is `what`.

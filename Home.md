@@ -5,6 +5,6 @@ External decks include the following make and models:
 - Loupedeck LoupedeckLive
 - Berhinger X-Touch Mini
 
-Cockpitdecks can be used on the same computer as X-Plane, or from a remote computer, networked connected to X-Plane.
+Cockpitdecks can be used on the same computer as X-Plane, or from a remote computer, network-connected to X-Plane.
 
 In Cockpitdecks, the [[Cockpit]] holds all your decks.
