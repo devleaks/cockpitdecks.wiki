@@ -67,31 +67,6 @@ If Cockpitdecks fails to connect to X-Plane or notices it does no longer receive
 
 # Cockpitdecks as a XPPython3 Plugin («SDK»)
 
-## Installation
+THIS METHOD IS NO LONGER AVAILABLE AND IS BEING REMOVED.
 
-Cockpitdecks X-Plane Plugin must be installed in XPPython3 plugin folder:
-
-```
-... /X-Plane 12/resources/plugins/PythonPlugins/PI_decks.py
-... /X-Plane 12/resources/plugins/PythonPlugins/decks/
-```
-
-It is then necessary to use XPPython3 Plugin to (pip) install a few python packages:
-
-```
-ruamel.yaml pillow avwx-engine scipy pyserial python-rtmidi mido streamdeck
-```
-
-XPPython3 scripts should be reloaded and plugin will start.
-
-The plugin starts by looking at the existence of a `deckconfig` folder in the folder of the aircraft currently being used, if any. If such a folder is found, Cockpitdeck will load decks and start.
-If the user changes aircraft, Cockpitdecks will change decks accordingly.
-If no `deckconfig` folder is found, Cockpitdecks will display a logo image on each deck that is capable of displaying images. The first key available is used to toggle the X-Plane Map display. (This is the *default* deck.)
-
-In this case, the Cockpitdecks Plugin Helper is not necessary.
-
-# Troubleshooting
-
-To report an issue with Cockpitdecks, you should always include the `XPPython3.log` file created in the X-Plane folder.
-
-The level of information produced in the file is controlled by the logging level parameter. (info=some information and warnings, debug=a lot of information for debugging purpose, your XPPython3.log file may grow quite large.) The parameter is available at the global plugin level (the entire plugin will report all messages), or can be set at a Cockpitdecks internal module level to pin point issues.
+(There was too many incompatibilities between X-Plane flight loops and blocking IO on deck devices.)
