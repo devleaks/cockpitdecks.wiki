@@ -1,6 +1,5 @@
-A *button* is the general term for a key, knob, or slider cursor on a deck.
-On a given deck, each element that can be pressed, turned, or slid is a *button*.
-The Button Definition is a list of parameters that describe what the button will do and how it will be represented in the deck. Here is an example of button definition:
+A *button* is the general term for a key, knob, rotary encoder, slider cursor, or even touch surface on a deck. On a given deck, each element that can be pressed, turned, or slid is a *button*.
+The *Button Definition* is a list of parameters that describe what the button will do when it is manipulated and how it will be represented on the deck if the deck can some how represent the state of that button. Here is an example of button definition:
 
 ```
 buttons:
@@ -18,8 +17,8 @@ buttons:
 ```
 
 The following section describe common button definition attributes.
-The button *Activation* page describes attributes specific to button activation: What a button will trigger or do when used.
-The button *Representation* page describes attributes specific to the display of the button on the deck.
+The button *Activation* page describes attributes specific to what a button will trigger or do when used.
+The button *Representation* page describes attributes specific to the *rendering* of the button on the deck.
 
 # Button (Common) Attributes
 
@@ -52,7 +51,7 @@ The label of a button is a short reminder of what the button does. The text of t
 ```
 
 Note: The Button Label should not be confused with Button Text. The Label exist for all buttons, and is displayed according to its attributes if the underlying button is capable.
-The Button Text is a text that is part of the Button display.
+The Button Text is a text that is part of the Button representation.
 
 #### Label Color
 See [[Colors|Cockpitdeck Resources#Colors]].
@@ -68,17 +67,9 @@ The position of the label is a 2 letter code:
 1. l, c, or r for left, center, or right-justified on the image (horizontal alignment),
 2. t, m, or b, for top, middle, or bottom of the image (vertical alignment).
 
-## Text Substitution
-In button text values, it is possible to use subsitution of coded string:
-- `${dataref-path}` is replaced by the scalar value of the dataref pointed by `dataref-path`.
-- `${formula}` is replaced by the value computed in the `formula` .
-- `${state:name}` is replaced by the scalar value of the button' state `name`.
-~~- `${button:full-button-name:variable}` is replaced by the scalar value of the button' value or state `name`. The full button name is `Cockpitdecks/deck-name/page-name/button-name:button-variable` where button variable is the name of the button internal variable (like `activation_count`). If button variable is omitted, the button current value is substituted.~~
-Note: A Text string value is not a formula and is not evaluated. Above strings are simply substituted.)
-
 # Button Value
 A Button has a value that is maintained and used mainly for representation.
-Please head [[here|Button Value]] for glory details about a button's value computation.
+Please head [[here|Button Value]] for details about a button's value computation.
 
 ## Button Initial Value
 A Button can force its first, initial value to set its startup or original state.
@@ -88,7 +79,7 @@ A Button can force its first, initial value to set its startup or original state
 ```
 
 This value is assigned as the button's current value on startup.
-In case of a Button with multiple values, each value has a independant `initial-value` attribute it is own attribute section.
+In case of a Button with multiple values, each value has a independant `initial-value` attribute in its own attribute section.
 
 # Button State
 Each button maintain its internal state: How many times it is pressed, released, turned clockwise or counter-clockwise, what is it current value, its previous, or last value. State information can be used by Button designer to control the button behavior and its representation.
@@ -96,8 +87,7 @@ Each button maintain its internal state: How many times it is pressed, released,
 1. activation_count (number of time button was pressed.)
 2. current_value
 3. previous_value
-*(more to come formally. Please refer to button activations, each activation type returns its own set of status values.)*
-
+*(Please refer to button activations, each activation type returns its own set of state values.)*
 
 # Button Activation
 
@@ -105,21 +95,24 @@ The `type` attribute of a button determine [[how the button will behave|Button A
 
 # Button Representation
 
-The representation of a Button determine [[how and what the button will display|Button Representation]] on the deck device. This depends on the capabilities of the button on the deck: LED, image, colored led button, sound...
+The representation of a Button determine [[what and how the button will display|Button Representation]] on the deck device. This depends on the capabilities of the button on the deck: LED, image, coloured led button, sound...
 The representation of a button is determined by *the presence of a special attribute in the definition of the button*.
 For example, if a button definition contains an attribute named `annunciator`, the button representation will be an [[Annunciator]]. A button can only define one representation in its definition. Otherwise, a warning is reported and the button is ignored.
 
+# Button Instantiation
+
+When a button is created, internal meta data are set first. Second, the Activation is installed and initialised. Third, the Representation is installed and initialized, as it may already use some activation information for rendering. Finally, the button is initialised. It will be rendered when the page that contains it is activated on a deck.
+
 # Button Validity
 
-Each button has a validity function that ensures that all necessary attributes are provided in its definition. If a button is not valid, its activation function will never be triggered. If its representation is not valid, it will not be rendered on the deck.
-If a button's activation is not valid, a small red triangle appears in the lower right corver of the key icon. A small red triangle also appears in the lower right corver of the key icon if Cockpitdecks suspect the button is not fully defined, like a placeholder button.
+Each button has a validity function that ensures that all necessary attributes are provided in its definition. If the activation of the button is not valid, its activation function will never be triggered, because of missing or misconfigurated parameters. If its representation is not valid, it will not be rendered on the deck.
+If a button is not valid, a small red triangle appears in the lower right corner of the key icon if the button is capable of representing it. A small blue triangle appears in the lower right corner of the key icon if Cockpitdecks suspect the button is a placeholder.
 
 # Button Description and Inpection
 
 Each button has an `describe()` method that prints in plain English what the button does and what it renders on the deck.
 
-Each button has an `inspect()` method that exposes internal values and state.
-The inspect method takes one parameter that determine what is displayed when invoked.
+Each button has an `inspect(what: str)` method that exposes internal values and state. The inspect method takes one parameter `what`  that determines what is displayed when invoked.
 
-These methods can be invoked from the [[Inspect|Button Activations for Developers#ButtonInspect]] button.
+These methods can be invoked from the [[Inspect|Button Activations for Developers#ButtonInspect]] button activation.
 

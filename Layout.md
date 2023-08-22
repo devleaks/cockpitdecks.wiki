@@ -13,7 +13,7 @@ The Layout folder contains the following files:
 ```
 
 # Config.yaml
-The `config.yaml` file inside a layout folder defined Layout-level attributes.
+The `config.yaml` file inside a layout folder defines Layout-level attributes.
 
 ```
 # This is at layout level
@@ -37,8 +37,10 @@ Optional. Default label size.
 `default-homepage-name`
 Optional. Default page name in layout.
 
+The default value of some attributes (like font, colors, and sizes) is fetched at the Cockpit level if they are not specified at the Layout level.
+
 # Pages
-Each other file in the folder is considered a [[Page]] in the layout.
+Other files in the folder are considered as [[Pages|Page]] in the layout.
 
 # Default Layout
-If a deck has no layout specified, Cockpitdeck will generate one with one default page that will display a logo image on the deck and use the first available button to toggle X-Plane Map On or Off.
+If a deck has no layout specified, Cockpitdeck will generate one with one default page that will display a logo image on the deck and use the first available push button to toggle X-Plane Map On or Off.

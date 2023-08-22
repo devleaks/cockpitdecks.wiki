@@ -1,12 +1,14 @@
 In the definition of the button, the `type` attribute determine what the button will do.
+
 For a given button on a deck, the action that the button will be able to carry over is limited to a set of valid types. A push button is not capable of rotations of an encoder.
+
 Each activation below list configuration attributes and internal values it maintains. Numeric internal values are accessible as `${state:variable-name}` in formula.
 
 # No Activation
 `type: none`
 Button with no activation are button used for [[display purpose only|Button Value]].
 
-## Status
+## State
 In spite of having no activation, the button maintain an internal state.
 `activation_count`
 `last_activated`
@@ -16,7 +18,7 @@ In spite of having no activation, the button maintain an internal state.
 `guarded`
 `managed`
 
-# LoadPage
+# Page
 `type: page`
 When the button is pressed, a deck will load a page of buttons.
 
@@ -26,35 +28,8 @@ Mandatory. Name of the page to load. The page must be in the Layout of the targe
 `remote_deck`
 Optional. If present, will load the page on the target deck.
 
-## Status
+## State
 `page`: page that is currently displayed.
-
-# Reload
-`type: reload`
-No option. Provoke the reload of all decks from initialisation.
-The procedure first gracefull terminates the current setup, and then reloads the setup.
-If a page different than the home page was currently loaded, the process will try to reload the same page if available in the new setup.
-This is mainly used during development process to create buttons, alter their appearance and re-load the configuration to see the changes.
-(Please note that reloading decks is a complex process, since it involves the reset of all devices, reloading all configurations, and displaying pages as they used to be, if still present.)
-
-# Inspect
-`type: inspect`
-No option. Provoke the output of information for all buttons of all pages or all decks.
-Mainly for development purpose.
-Inspection always starts at the Cockpit level and may or may not crawl down into its constituting parts like decks, layouts, pages, and buttons.
-
-## Attributes
-`what`
-Optional. A keyword that indicates what should be inspected when the button is pressed. Default value is `status`. Possible values are:
-- `status`: display all cockpit, decks, pages, button statuses.
-- `threads`: list all running threads. Stops at the deck level.
-- `value`: display button values.
-- `datarefs`: display button dataref values.
-- `what`: describe what the button does (activation) and how it renders (representation).
-
-# Stop
-`type: stop`
-No option. Gracefully terminates the current setup.
 
 # Push
 `type: push`
@@ -113,7 +88,7 @@ Cycle Up and Down button.
 
 ## Attributes
 `commands`
-X-Plane command that are executed when pushes increase value, and when descrease value.
+X-Plane commands that are executed when pushes increase value, and when pushes descrease value.
 `stops=3`
 Number of stop values. For example: Stops=3 will give 0-1-2-1-0 cycles, with 3 stops 0, 1, and 2.
 `initial-value`
@@ -132,7 +107,7 @@ An Encoder is a rotating knob or dial with *steps*. Steps are often materialised
 `commands`
 An Encoder has two commands, one that is executed for each step while turning clockwise, and one for each step when turning counter-clockwise.
 
-## Status
+## State
 `rotation_clockwise`: number of times/clicks the encoder was turned clockwise.
 `rotation_counterclockwise`: same.
 
@@ -193,7 +168,7 @@ Minimal value.
 `max`
 Maximal value.
 `formula`
-Optional. Formula to transform the `${button-value}` *before* it is sent to the dataref.
+Optional. Formula to transform the `${state:button-value}` *before* it is sent to the dataref.
 `set-dataref`
 Optional dataref to set to the value of the computed value. The value is sent right away, after each encoder activation.
 
@@ -205,27 +180,31 @@ A Slider is a one dimensional cursor that produces a continuous value within a r
 `set-dataref`
 Optional. Dataref to write the value to, if present.
 `formula`
-Optional. Formula to transform the `${button-value}` (value produced by the slider) *before* it is sent to the dataref.
+Optional. Formula to transform the `${state:button-value}` (value produced by the slider) *before* it is sent to the dataref.
 
 # Swipe
 `type: swipe`
 A Swipe is a 2 dimensional movement of a finger on a surface. The event produced consists of the start and end positions of the finger relative to the surface (x, y) and timing information (time stamp).
+
 (Currently not used.)
 
 The Swipe event has no attribute.
 
-## Status
+## State
 The event of a swipe is complex. The entire event is available as `last_event`.
 The event has the following structure:
 
 ```yaml
-ts_start:
-ts_end:
-pos_start:
-pos_end:
+ts_start: 123.456
+ts_end: 135.246
+pos_start: (23, 48)
+pos_end: (78, 42)
 ```
 
+# Button Activations for Developers
+Reload, Stop, or Inspect are [[special activations for developer|Button Activations for Developers]].
+These activations are normally not used during regular operations.
 
 # Activation Validity
 Each Activation has a `is_valid()` method that checks whether all necessary attributes or parameters are available to it. The inspect keyword to trigger button validity inspection is `valid`.
-Each Activation also has a `describe()` method that displays and explains what it does. The inspect keyword for displaying activation description is `what`.
+Each Activation also has a `describe()` method that displays and explains what it does. The inspect keyword for displaying activation description is `desc`.

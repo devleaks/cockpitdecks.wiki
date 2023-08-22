@@ -1,1 +1,0 @@
-[Relocated here](https://github.com/devleaks/cockpitdecks/wiki/Annunciator).

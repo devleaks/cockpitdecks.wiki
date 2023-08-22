@@ -1,5 +1,5 @@
 A Page is a collection of button definitions that will be installed and used on the deck at a given moment.
-A deck displays one Page of buttons and allow end-users to press them to trigger actions. Actions to be performed a defined in the button definition, together with the appearance of the button on the deck. The appearance of the button is constrained by the ability of the deck: Image icon, LED, colored LED, or sometimes, or, sometimes, no display at all.
+A deck displays one Page of buttons and allow end-users to press them to trigger actions. Actions to be performed are defined in the button definition, together with the appearance of the button on the deck. Actions are constrained by the type of push button or encoder. A push button cannot be rotated. The appearance of the button is also constrained by the ability of the deck: Image icon, LED, colored LED, or, sometimes, no display at all.
 
 ## Attributes
 A Page contains the following attributes:
@@ -16,12 +16,11 @@ buttons:
     options: dot, nostate
 includes: views
 fill-empty-keys: true
-default-empty-keys-fill-color: (200, 200, 230)
 ```
 
 ### name
-Name of the Page. Superceedes the file name.
-If no name is given, the name of the page is the page file name (without the yaml extension.)
+Name of the Page. Superceedes the file name. Case sensitive.
+If no name is given, the name of the page is the page file name (without the `.Yaml ` extension.)
 For a given layout, all pages must have different names, otherwise an error is reported, and the page with the same name is ignored.
 ### buttons
 Mandatory.
@@ -32,14 +31,13 @@ Included pages are first merged inside the main page, and then submitted for dis
 ### default-*
 Default values to be used at the Page-level for display.
 ### fill-empty-keys
-Fill color of keys without definition.
-If no color is uspplied, keys are left as they are, or blackened.
+Whether to fill unused keys with a default button definition as a placeholder.
 
-The default value of some attributes (like font, colors, and sizes) if fetched at the Layout level.
+The default value of some attributes (like font, colors, and sizes) is fetched at the Layout level if they are not specified at the Page level.
 
 # Buttons
 The `buttons` attributes contains all [[button definitions|Button]].
 
 # Default Page
 If no Page is found in the Layout folder, Cockpit deck will create a default page which consists of a logo displayed on the deck (if the deck is capable of displaying images).
-The first available button will be used to toggle the X-Plane Map On or Off.
+The first available button will be programmed to toggle the X-Plane Map On or Off.
