@@ -7,4 +7,4 @@ External decks include the following make and models:
 
 Cockpitdecks can be used on the same computer as X-Plane, or from a remote computer, network-connected to X-Plane.
 
-In Cockpitdecks, the [[Cockpit]] holds all your decks.
+[Documentation has moved here](https://devleaks.github.io/cockpitdecks-docs/).
